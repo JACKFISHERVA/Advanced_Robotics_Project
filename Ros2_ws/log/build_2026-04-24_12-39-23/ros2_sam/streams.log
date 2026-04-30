@@ -1,0 +1,63 @@
+[0.357s] Invoking command in '/Ros2_ws/src/ros2_sam/ros2_sam': PYTHONPATH=/Ros2_ws/build/ros2_sam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/ros2_sam/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ros2_sam build --build-base /Ros2_ws/build/ros2_sam/build install --record /Ros2_ws/build/ros2_sam/install.log --single-version-externally-managed install_data
+[0.480s] running egg_info
+[0.480s] creating ../../../build/ros2_sam/ros2_sam.egg-info
+[0.480s] writing ../../../build/ros2_sam/ros2_sam.egg-info/PKG-INFO
+[0.480s] writing dependency_links to ../../../build/ros2_sam/ros2_sam.egg-info/dependency_links.txt
+[0.481s] writing entry points to ../../../build/ros2_sam/ros2_sam.egg-info/entry_points.txt
+[0.481s] writing requirements to ../../../build/ros2_sam/ros2_sam.egg-info/requires.txt
+[0.481s] writing top-level names to ../../../build/ros2_sam/ros2_sam.egg-info/top_level.txt
+[0.481s] writing manifest file '../../../build/ros2_sam/ros2_sam.egg-info/SOURCES.txt'
+[0.482s] reading manifest file '../../../build/ros2_sam/ros2_sam.egg-info/SOURCES.txt'
+[0.482s] writing manifest file '../../../build/ros2_sam/ros2_sam.egg-info/SOURCES.txt'
+[0.482s] running build
+[0.482s] running build_py
+[0.482s] creating /Ros2_ws/build/ros2_sam/build
+[0.482s] creating /Ros2_ws/build/ros2_sam/build/lib
+[0.482s] creating /Ros2_ws/build/ros2_sam/build/lib/scripts
+[0.482s] copying scripts/__init__.py -> /Ros2_ws/build/ros2_sam/build/lib/scripts
+[0.482s] copying scripts/sam_server_node.py -> /Ros2_ws/build/ros2_sam/build/lib/scripts
+[0.487s] copying scripts/sam_client_node.py -> /Ros2_ws/build/ros2_sam/build/lib/scripts
+[0.487s] creating /Ros2_ws/build/ros2_sam/build/lib/ros2_sam
+[0.487s] copying ros2_sam/sam.py -> /Ros2_ws/build/ros2_sam/build/lib/ros2_sam
+[0.488s] copying ros2_sam/sam_client.py -> /Ros2_ws/build/ros2_sam/build/lib/ros2_sam
+[0.488s] copying ros2_sam/__init__.py -> /Ros2_ws/build/ros2_sam/build/lib/ros2_sam
+[0.488s] copying ros2_sam/utils.py -> /Ros2_ws/build/ros2_sam/build/lib/ros2_sam
+[0.489s] copying ros2_sam/sam_server.py -> /Ros2_ws/build/ros2_sam/build/lib/ros2_sam
+[0.489s] running install
+[0.489s] running install_lib
+[0.489s] creating /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/scripts
+[0.489s] copying /Ros2_ws/build/ros2_sam/build/lib/scripts/__init__.py -> /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/scripts
+[0.489s] copying /Ros2_ws/build/ros2_sam/build/lib/scripts/sam_server_node.py -> /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/scripts
+[0.489s] copying /Ros2_ws/build/ros2_sam/build/lib/scripts/sam_client_node.py -> /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/scripts
+[0.489s] creating /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam
+[0.489s] copying /Ros2_ws/build/ros2_sam/build/lib/ros2_sam/sam.py -> /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam
+[0.489s] copying /Ros2_ws/build/ros2_sam/build/lib/ros2_sam/sam_client.py -> /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam
+[0.489s] copying /Ros2_ws/build/ros2_sam/build/lib/ros2_sam/__init__.py -> /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam
+[0.489s] copying /Ros2_ws/build/ros2_sam/build/lib/ros2_sam/utils.py -> /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam
+[0.489s] copying /Ros2_ws/build/ros2_sam/build/lib/ros2_sam/sam_server.py -> /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam
+[0.490s] byte-compiling /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/scripts/__init__.py to __init__.cpython-310.pyc
+[0.490s] byte-compiling /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/scripts/sam_server_node.py to sam_server_node.cpython-310.pyc
+[0.490s] byte-compiling /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/scripts/sam_client_node.py to sam_client_node.cpython-310.pyc
+[0.490s] byte-compiling /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam/sam.py to sam.cpython-310.pyc
+[0.490s] byte-compiling /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam/sam_client.py to sam_client.cpython-310.pyc
+[0.491s] byte-compiling /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam/__init__.py to __init__.cpython-310.pyc
+[0.491s] byte-compiling /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam/utils.py to utils.cpython-310.pyc
+[0.491s] byte-compiling /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam/sam_server.py to sam_server.cpython-310.pyc
+[0.492s] running install_data
+[0.492s] creating /Ros2_ws/install/ros2_sam/share/ament_index
+[0.492s] creating /Ros2_ws/install/ros2_sam/share/ament_index/resource_index
+[0.492s] creating /Ros2_ws/install/ros2_sam/share/ament_index/resource_index/packages
+[0.492s] copying resource/ros2_sam -> /Ros2_ws/install/ros2_sam/share/ament_index/resource_index/packages
+[0.492s] copying package.xml -> /Ros2_ws/install/ros2_sam/share/ros2_sam
+[0.492s] creating /Ros2_ws/install/ros2_sam/share/ros2_sam/launch
+[0.492s] copying launch/server.launch.py -> /Ros2_ws/install/ros2_sam/share/ros2_sam/launch
+[0.492s] creating /Ros2_ws/install/ros2_sam/share/ros2_sam/data
+[0.492s] copying data/lab.png -> /Ros2_ws/install/ros2_sam/share/ros2_sam/data
+[0.494s] copying data/car.jpg -> /Ros2_ws/install/ros2_sam/share/ros2_sam/data
+[0.495s] running install_egg_info
+[0.496s] Copying ../../../build/ros2_sam/ros2_sam.egg-info to /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam-1.0.0-py3.10.egg-info
+[0.497s] running install_scripts
+[0.508s] Installing sam_client_node script to /Ros2_ws/install/ros2_sam/lib/ros2_sam
+[0.508s] Installing sam_server_node script to /Ros2_ws/install/ros2_sam/lib/ros2_sam
+[0.508s] writing list of installed files to '/Ros2_ws/build/ros2_sam/install.log'
+[0.523s] Invoked command in '/Ros2_ws/src/ros2_sam/ros2_sam' returned '0': PYTHONPATH=/Ros2_ws/build/ros2_sam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/ros2_sam/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ros2_sam build --build-base /Ros2_ws/build/ros2_sam/build install --record /Ros2_ws/build/ros2_sam/install.log --single-version-externally-managed install_data

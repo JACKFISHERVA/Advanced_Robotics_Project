@@ -1,0 +1,21 @@
+[1.143s] Invoking command in '/Ros2_ws/src/imu_deskew_scan': PYTHONPATH=/Ros2_ws/build/imu_deskew_scan/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/imu_deskew_scan/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/imu_deskew_scan build --build-base /Ros2_ws/build/imu_deskew_scan/build install --record /Ros2_ws/build/imu_deskew_scan/install.log --single-version-externally-managed install_data
+[1.282s] running egg_info
+[1.283s] writing ../../build/imu_deskew_scan/imu_deskew_scan.egg-info/PKG-INFO
+[1.283s] writing dependency_links to ../../build/imu_deskew_scan/imu_deskew_scan.egg-info/dependency_links.txt
+[1.283s] writing entry points to ../../build/imu_deskew_scan/imu_deskew_scan.egg-info/entry_points.txt
+[1.283s] writing requirements to ../../build/imu_deskew_scan/imu_deskew_scan.egg-info/requires.txt
+[1.283s] writing top-level names to ../../build/imu_deskew_scan/imu_deskew_scan.egg-info/top_level.txt
+[1.284s] reading manifest file '../../build/imu_deskew_scan/imu_deskew_scan.egg-info/SOURCES.txt'
+[1.284s] writing manifest file '../../build/imu_deskew_scan/imu_deskew_scan.egg-info/SOURCES.txt'
+[1.284s] running build
+[1.284s] running build_py
+[1.284s] running install
+[1.285s] running install_lib
+[1.285s] running install_data
+[1.285s] running install_egg_info
+[1.286s] removing '/Ros2_ws/install/imu_deskew_scan/lib/python3.10/site-packages/imu_deskew_scan-0.0.0-py3.10.egg-info' (and everything under it)
+[1.287s] Copying ../../build/imu_deskew_scan/imu_deskew_scan.egg-info to /Ros2_ws/install/imu_deskew_scan/lib/python3.10/site-packages/imu_deskew_scan-0.0.0-py3.10.egg-info
+[1.287s] running install_scripts
+[1.300s] Installing imu_deskew_scan script to /Ros2_ws/install/imu_deskew_scan/lib/imu_deskew_scan
+[1.300s] writing list of installed files to '/Ros2_ws/build/imu_deskew_scan/install.log'
+[1.324s] Invoked command in '/Ros2_ws/src/imu_deskew_scan' returned '0': PYTHONPATH=/Ros2_ws/build/imu_deskew_scan/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/imu_deskew_scan/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/imu_deskew_scan build --build-base /Ros2_ws/build/imu_deskew_scan/build install --record /Ros2_ws/build/imu_deskew_scan/install.log --single-version-externally-managed install_data

@@ -1,0 +1,19 @@
+[1.123s] Invoking command in '/Ros2_ws/src/segment-anything': PYTHONPATH=/Ros2_ws/build/segment_anything/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/segment_anything/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/segment_anything build --build-base /Ros2_ws/build/segment_anything/build install --record /Ros2_ws/build/segment_anything/install.log --single-version-externally-managed
+[1.269s] running egg_info
+[1.269s] writing ../../build/segment_anything/segment_anything.egg-info/PKG-INFO
+[1.269s] writing dependency_links to ../../build/segment_anything/segment_anything.egg-info/dependency_links.txt
+[1.269s] writing requirements to ../../build/segment_anything/segment_anything.egg-info/requires.txt
+[1.269s] writing top-level names to ../../build/segment_anything/segment_anything.egg-info/top_level.txt
+[1.271s] reading manifest file '../../build/segment_anything/segment_anything.egg-info/SOURCES.txt'
+[1.271s] adding license file 'LICENSE'
+[1.271s] writing manifest file '../../build/segment_anything/segment_anything.egg-info/SOURCES.txt'
+[1.271s] running build
+[1.271s] running build_py
+[1.272s] running install
+[1.272s] running install_lib
+[1.274s] running install_egg_info
+[1.275s] removing '/Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything-1.0-py3.10.egg-info' (and everything under it)
+[1.275s] Copying ../../build/segment_anything/segment_anything.egg-info to /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything-1.0-py3.10.egg-info
+[1.275s] running install_scripts
+[1.288s] writing list of installed files to '/Ros2_ws/build/segment_anything/install.log'
+[1.308s] Invoked command in '/Ros2_ws/src/segment-anything' returned '0': PYTHONPATH=/Ros2_ws/build/segment_anything/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/segment_anything/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/segment_anything build --build-base /Ros2_ws/build/segment_anything/build install --record /Ros2_ws/build/segment_anything/install.log --single-version-externally-managed

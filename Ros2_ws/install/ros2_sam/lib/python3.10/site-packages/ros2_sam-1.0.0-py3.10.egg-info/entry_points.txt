@@ -1,0 +1,4 @@
+[console_scripts]
+sam_client_node = scripts.sam_client_node:main
+sam_server_node = scripts.sam_server_node:main
+

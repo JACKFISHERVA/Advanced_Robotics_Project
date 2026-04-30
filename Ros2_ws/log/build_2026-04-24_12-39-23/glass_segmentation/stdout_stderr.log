@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/glass_segmentation/glass_segmentation.egg-info
+writing ../../build/glass_segmentation/glass_segmentation.egg-info/PKG-INFO
+writing dependency_links to ../../build/glass_segmentation/glass_segmentation.egg-info/dependency_links.txt
+writing entry points to ../../build/glass_segmentation/glass_segmentation.egg-info/entry_points.txt
+writing requirements to ../../build/glass_segmentation/glass_segmentation.egg-info/requires.txt
+writing top-level names to ../../build/glass_segmentation/glass_segmentation.egg-info/top_level.txt
+writing manifest file '../../build/glass_segmentation/glass_segmentation.egg-info/SOURCES.txt'
+reading manifest file '../../build/glass_segmentation/glass_segmentation.egg-info/SOURCES.txt'
+writing manifest file '../../build/glass_segmentation/glass_segmentation.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /Ros2_ws/build/glass_segmentation/build
+creating /Ros2_ws/build/glass_segmentation/build/lib
+creating /Ros2_ws/build/glass_segmentation/build/lib/glass_segmentation
+copying glass_segmentation/glass_segmenter.py -> /Ros2_ws/build/glass_segmentation/build/lib/glass_segmentation
+copying glass_segmentation/__init__.py -> /Ros2_ws/build/glass_segmentation/build/lib/glass_segmentation
+running install
+running install_lib
+creating /Ros2_ws/install/glass_segmentation/lib/python3.10/site-packages/glass_segmentation
+copying /Ros2_ws/build/glass_segmentation/build/lib/glass_segmentation/glass_segmenter.py -> /Ros2_ws/install/glass_segmentation/lib/python3.10/site-packages/glass_segmentation
+copying /Ros2_ws/build/glass_segmentation/build/lib/glass_segmentation/__init__.py -> /Ros2_ws/install/glass_segmentation/lib/python3.10/site-packages/glass_segmentation
+byte-compiling /Ros2_ws/install/glass_segmentation/lib/python3.10/site-packages/glass_segmentation/glass_segmenter.py to glass_segmenter.cpython-310.pyc
+byte-compiling /Ros2_ws/install/glass_segmentation/lib/python3.10/site-packages/glass_segmentation/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /Ros2_ws/install/glass_segmentation/share/ament_index
+creating /Ros2_ws/install/glass_segmentation/share/ament_index/resource_index
+creating /Ros2_ws/install/glass_segmentation/share/ament_index/resource_index/packages
+copying resource/glass_segmentation -> /Ros2_ws/install/glass_segmentation/share/ament_index/resource_index/packages
+copying package.xml -> /Ros2_ws/install/glass_segmentation/share/glass_segmentation
+running install_egg_info
+Copying ../../build/glass_segmentation/glass_segmentation.egg-info to /Ros2_ws/install/glass_segmentation/lib/python3.10/site-packages/glass_segmentation-0.0.0-py3.10.egg-info
+running install_scripts
+Installing glass_segmenter script to /Ros2_ws/install/glass_segmentation/lib/glass_segmentation
+writing list of installed files to '/Ros2_ws/build/glass_segmentation/install.log'

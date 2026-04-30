@@ -1,0 +1,39 @@
+running egg_info
+creating ../../build/husky_cloud_fusion/husky_cloud_fusion.egg-info
+writing ../../build/husky_cloud_fusion/husky_cloud_fusion.egg-info/PKG-INFO
+writing dependency_links to ../../build/husky_cloud_fusion/husky_cloud_fusion.egg-info/dependency_links.txt
+writing entry points to ../../build/husky_cloud_fusion/husky_cloud_fusion.egg-info/entry_points.txt
+writing requirements to ../../build/husky_cloud_fusion/husky_cloud_fusion.egg-info/requires.txt
+writing top-level names to ../../build/husky_cloud_fusion/husky_cloud_fusion.egg-info/top_level.txt
+writing manifest file '../../build/husky_cloud_fusion/husky_cloud_fusion.egg-info/SOURCES.txt'
+reading manifest file '../../build/husky_cloud_fusion/husky_cloud_fusion.egg-info/SOURCES.txt'
+writing manifest file '../../build/husky_cloud_fusion/husky_cloud_fusion.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /Ros2_ws/build/husky_cloud_fusion/build
+creating /Ros2_ws/build/husky_cloud_fusion/build/lib
+creating /Ros2_ws/build/husky_cloud_fusion/build/lib/husky_cloud_fusion
+copying husky_cloud_fusion/__init__.py -> /Ros2_ws/build/husky_cloud_fusion/build/lib/husky_cloud_fusion
+copying husky_cloud_fusion/fusion_node.py -> /Ros2_ws/build/husky_cloud_fusion/build/lib/husky_cloud_fusion
+running install
+running install_lib
+creating /Ros2_ws/install/husky_cloud_fusion/lib/python3.10/site-packages/husky_cloud_fusion
+copying /Ros2_ws/build/husky_cloud_fusion/build/lib/husky_cloud_fusion/__init__.py -> /Ros2_ws/install/husky_cloud_fusion/lib/python3.10/site-packages/husky_cloud_fusion
+copying /Ros2_ws/build/husky_cloud_fusion/build/lib/husky_cloud_fusion/fusion_node.py -> /Ros2_ws/install/husky_cloud_fusion/lib/python3.10/site-packages/husky_cloud_fusion
+byte-compiling /Ros2_ws/install/husky_cloud_fusion/lib/python3.10/site-packages/husky_cloud_fusion/__init__.py to __init__.cpython-310.pyc
+byte-compiling /Ros2_ws/install/husky_cloud_fusion/lib/python3.10/site-packages/husky_cloud_fusion/fusion_node.py to fusion_node.cpython-310.pyc
+running install_data
+creating /Ros2_ws/install/husky_cloud_fusion/share/ament_index
+creating /Ros2_ws/install/husky_cloud_fusion/share/ament_index/resource_index
+creating /Ros2_ws/install/husky_cloud_fusion/share/ament_index/resource_index/packages
+copying resource/husky_cloud_fusion -> /Ros2_ws/install/husky_cloud_fusion/share/ament_index/resource_index/packages
+copying package.xml -> /Ros2_ws/install/husky_cloud_fusion/share/husky_cloud_fusion
+creating /Ros2_ws/install/husky_cloud_fusion/share/husky_cloud_fusion/launch
+copying launch/fusion.launch.py -> /Ros2_ws/install/husky_cloud_fusion/share/husky_cloud_fusion/launch
+creating /Ros2_ws/install/husky_cloud_fusion/share/husky_cloud_fusion/config
+copying config/ekf.yaml -> /Ros2_ws/install/husky_cloud_fusion/share/husky_cloud_fusion/config
+running install_egg_info
+Copying ../../build/husky_cloud_fusion/husky_cloud_fusion.egg-info to /Ros2_ws/install/husky_cloud_fusion/lib/python3.10/site-packages/husky_cloud_fusion-0.0.1-py3.10.egg-info
+running install_scripts
+Installing fusion_node script to /Ros2_ws/install/husky_cloud_fusion/lib/husky_cloud_fusion
+writing list of installed files to '/Ros2_ws/build/husky_cloud_fusion/install.log'

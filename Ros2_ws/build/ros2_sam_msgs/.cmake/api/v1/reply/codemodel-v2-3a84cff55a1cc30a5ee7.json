@@ -1,0 +1,258 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-10c3c8f8f2533e4e3351.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "ros2_sam_msgs__py",
+					"jsonFile" : "directory-ros2_sam_msgs__py-Release-76f50f4c36d19a10c824.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/Ros2_ws/build/ros2_sam_msgs/ros2_sam_msgs__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "ros2_sam_msgs__rs",
+					"jsonFile" : "directory-ros2_sam_msgs__rs-Release-a047a1cab93290ef6bcf.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/Ros2_ws/build/ros2_sam_msgs/ros2_sam_msgs__rs",
+					"targetIndexes" : 
+					[
+						16
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "ros2_sam_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_ros2_sam_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_ros2_sam_msgs_egg-Release-3dd93f993cfd713ab2cd.json",
+					"name" : "ament_cmake_python_build_ros2_sam_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_ros2_sam_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_ros2_sam_msgs-Release-3ffa68c705edc8a8cda3.json",
+					"name" : "ament_cmake_python_copy_ros2_sam_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_sam_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_sam_msgs-Release-478adf14cc44bb9c255b.json",
+					"name" : "ros2_sam_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_sam_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_sam_msgs__cpp-Release-e957d1330bef8db5bb66.json",
+					"name" : "ros2_sam_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ros2_sam_msgs__py::@f10b0a21a2f9b2b39fbf",
+					"jsonFile" : "target-ros2_sam_msgs__py-Release-7d6fe1b82b3144ad82d7.json",
+					"name" : "ros2_sam_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_sam_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_sam_msgs__rosidl_generator_c-Release-acc85831d1ed0a4fa40d.json",
+					"name" : "ros2_sam_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_sam_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_sam_msgs__rosidl_generator_py-Release-5050fce5fc566ed6c824.json",
+					"name" : "ros2_sam_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_sam_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_sam_msgs__rosidl_typesupport_c-Release-173c21c7c9253109c8ac.json",
+					"name" : "ros2_sam_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_sam_msgs__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_sam_msgs__rosidl_typesupport_c__pyext-Release-f881b49019766778d84e.json",
+					"name" : "ros2_sam_msgs__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_sam_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_sam_msgs__rosidl_typesupport_cpp-Release-a77cf1f2ec50f739a7d4.json",
+					"name" : "ros2_sam_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_sam_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_sam_msgs__rosidl_typesupport_fastrtps_c-Release-e4c256577c0cf8b8c495.json",
+					"name" : "ros2_sam_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_sam_msgs__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_sam_msgs__rosidl_typesupport_fastrtps_c__pyext-Release-e1e5c90cf43021c93cc5.json",
+					"name" : "ros2_sam_msgs__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_sam_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_sam_msgs__rosidl_typesupport_fastrtps_cpp-Release-64953295b508e0a4535a.json",
+					"name" : "ros2_sam_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_sam_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_sam_msgs__rosidl_typesupport_introspection_c-Release-cfaf15a0a2023c7775e4.json",
+					"name" : "ros2_sam_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_sam_msgs__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_sam_msgs__rosidl_typesupport_introspection_c__pyext-Release-9fdae1204f6f827edc1f.json",
+					"name" : "ros2_sam_msgs__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_sam_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_sam_msgs__rosidl_typesupport_introspection_cpp-Release-e8dbb84ef60c3053b00a.json",
+					"name" : "ros2_sam_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "ros2_sam_msgs__rs::@ab9e970e52d7d3325513",
+					"jsonFile" : "target-ros2_sam_msgs__rs-Release-c5b838fbf30270d8a0d2.json",
+					"name" : "ros2_sam_msgs__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros2_sam_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros2_sam_msgs_uninstall-Release-ee4b336422f579834a8d.json",
+					"name" : "ros2_sam_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-ef3e2d153bfe89f2a5f0.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Ros2_ws/build/ros2_sam_msgs",
+		"source" : "/Ros2_ws/src/ros2_sam/ros2_sam_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

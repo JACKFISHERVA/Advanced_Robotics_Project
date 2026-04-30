@@ -1,0 +1,554 @@
+[0.062s] [34mcolcon[0m [1;30mDEBUG[0m [32mCommand line arguments: ['/usr/bin/colcon', 'build'][0m
+[0.062s] [34mcolcon[0m [1;30mDEBUG[0m [32mParsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=20, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7d69c33b4520>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7d69c3545930>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7d69c3545930>>)[0m
+[0.150s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) check parameters
+[0.150s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) check parameters
+[0.151s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) check parameters
+[0.151s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) check parameters
+[0.151s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) discover
+[0.151s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) discover
+[0.151s] [34mcolcon.colcon_core.package_discovery[0m [1;30mINFO[0m Crawling recursively for packages in '/Ros2_ws'
+[0.151s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.151s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore'
+[0.151s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore_ament_install'
+[0.151s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_pkg']
+[0.151s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_pkg'
+[0.151s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_meta']
+[0.151s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_meta'
+[0.151s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ros']
+[0.151s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ros'
+[0.157s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['cmake', 'python']
+[0.157s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'cmake'
+[0.157s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python'
+[0.157s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['python_setup_py']
+[0.157s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python_setup_py'
+[0.157s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.157s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extension 'ignore'
+[0.157s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) ignored
+[0.157s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.157s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extension 'ignore'
+[0.157s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) ignored
+[0.157s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.157s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extension 'ignore'
+[0.157s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) ignored
+[0.157s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(models) by extensions ['ignore', 'ignore_ament_install']
+[0.157s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(models) by extension 'ignore'
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(models) by extension 'ignore_ament_install'
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(models) by extensions ['colcon_pkg']
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(models) by extension 'colcon_pkg'
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(models) by extensions ['colcon_meta']
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(models) by extension 'colcon_meta'
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(models) by extensions ['ros']
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(models) by extension 'ros'
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(models) by extensions ['cmake', 'python']
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(models) by extension 'cmake'
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(models) by extension 'python'
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(models) by extensions ['python_setup_py']
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(models) by extension 'python_setup_py'
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ignore'
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ignore_ament_install'
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['colcon_pkg']
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'colcon_pkg'
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['colcon_meta']
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'colcon_meta'
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['ros']
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ros'
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['cmake', 'python']
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'cmake'
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'python'
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['python_setup_py']
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'python_setup_py'
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/glass_segmentation) by extensions ['ignore', 'ignore_ament_install']
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/glass_segmentation) by extension 'ignore'
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/glass_segmentation) by extension 'ignore_ament_install'
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/glass_segmentation) by extensions ['colcon_pkg']
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/glass_segmentation) by extension 'colcon_pkg'
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/glass_segmentation) by extensions ['colcon_meta']
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/glass_segmentation) by extension 'colcon_meta'
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/glass_segmentation) by extensions ['ros']
+[0.158s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/glass_segmentation) by extension 'ros'
+[0.160s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/glass_segmentation' with type 'ros.ament_python' and name 'glass_segmentation'[0m
+[0.160s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_cloud_fusion) by extensions ['ignore', 'ignore_ament_install']
+[0.160s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_cloud_fusion) by extension 'ignore'
+[0.160s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_cloud_fusion) by extension 'ignore_ament_install'
+[0.160s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_cloud_fusion) by extensions ['colcon_pkg']
+[0.160s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_cloud_fusion) by extension 'colcon_pkg'
+[0.160s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_cloud_fusion) by extensions ['colcon_meta']
+[0.160s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_cloud_fusion) by extension 'colcon_meta'
+[0.160s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_cloud_fusion) by extensions ['ros']
+[0.160s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_cloud_fusion) by extension 'ros'
+[0.161s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/husky_cloud_fusion' with type 'ros.ament_python' and name 'husky_cloud_fusion'[0m
+[0.161s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.161s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_controller) by extension 'ignore'
+[0.161s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_controller) by extension 'ignore_ament_install'
+[0.161s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_controller) by extensions ['colcon_pkg']
+[0.161s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_controller) by extension 'colcon_pkg'
+[0.161s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_controller) by extensions ['colcon_meta']
+[0.161s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_controller) by extension 'colcon_meta'
+[0.161s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_controller) by extensions ['ros']
+[0.161s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_controller) by extension 'ros'
+[0.161s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/husky_controller' with type 'ros.ament_python' and name 'husky_controller'[0m
+[0.161s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_slam_vlp16) by extensions ['ignore', 'ignore_ament_install']
+[0.161s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_slam_vlp16) by extension 'ignore'
+[0.161s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_slam_vlp16) by extension 'ignore_ament_install'
+[0.162s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_slam_vlp16) by extensions ['colcon_pkg']
+[0.162s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_slam_vlp16) by extension 'colcon_pkg'
+[0.162s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_slam_vlp16) by extensions ['colcon_meta']
+[0.162s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_slam_vlp16) by extension 'colcon_meta'
+[0.162s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_slam_vlp16) by extensions ['ros']
+[0.162s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/husky_slam_vlp16) by extension 'ros'
+[0.162s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/husky_slam_vlp16' with type 'ros.ament_python' and name 'husky_slam_vlp16'[0m
+[0.162s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/imu_deskew_scan) by extensions ['ignore', 'ignore_ament_install']
+[0.167s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/imu_deskew_scan) by extension 'ignore'
+[0.167s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/imu_deskew_scan) by extension 'ignore_ament_install'
+[0.167s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/imu_deskew_scan) by extensions ['colcon_pkg']
+[0.167s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/imu_deskew_scan) by extension 'colcon_pkg'
+[0.167s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/imu_deskew_scan) by extensions ['colcon_meta']
+[0.167s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/imu_deskew_scan) by extension 'colcon_meta'
+[0.167s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/imu_deskew_scan) by extensions ['ros']
+[0.167s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/imu_deskew_scan) by extension 'ros'
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/imu_deskew_scan' with type 'ros.ament_python' and name 'imu_deskew_scan'[0m
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam) by extensions ['ignore', 'ignore_ament_install']
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam) by extension 'ignore'
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam) by extension 'ignore_ament_install'
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam) by extensions ['colcon_pkg']
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam) by extension 'colcon_pkg'
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam) by extensions ['colcon_meta']
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam) by extension 'colcon_meta'
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam) by extensions ['ros']
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam) by extension 'ros'
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam) by extensions ['cmake', 'python']
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam) by extension 'cmake'
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam) by extension 'python'
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam) by extensions ['python_setup_py']
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam) by extension 'python_setup_py'
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc) by extensions ['ignore', 'ignore_ament_install']
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc) by extension 'ignore'
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc) by extension 'ignore_ament_install'
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc) by extensions ['colcon_pkg']
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc) by extension 'colcon_pkg'
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc) by extensions ['colcon_meta']
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc) by extension 'colcon_meta'
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc) by extensions ['ros']
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc) by extension 'ros'
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc) by extensions ['cmake', 'python']
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc) by extension 'cmake'
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc) by extension 'python'
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc) by extensions ['python_setup_py']
+[0.168s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc) by extension 'python_setup_py'
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc/figures) by extensions ['ignore', 'ignore_ament_install']
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc/figures) by extension 'ignore'
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc/figures) by extension 'ignore_ament_install'
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc/figures) by extensions ['colcon_pkg']
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc/figures) by extension 'colcon_pkg'
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc/figures) by extensions ['colcon_meta']
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc/figures) by extension 'colcon_meta'
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc/figures) by extensions ['ros']
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc/figures) by extension 'ros'
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc/figures) by extensions ['cmake', 'python']
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc/figures) by extension 'cmake'
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc/figures) by extension 'python'
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc/figures) by extensions ['python_setup_py']
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/doc/figures) by extension 'python_setup_py'
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/ros2_sam) by extensions ['ignore', 'ignore_ament_install']
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/ros2_sam) by extension 'ignore'
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/ros2_sam) by extension 'ignore_ament_install'
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/ros2_sam) by extensions ['colcon_pkg']
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/ros2_sam) by extension 'colcon_pkg'
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/ros2_sam) by extensions ['colcon_meta']
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/ros2_sam) by extension 'colcon_meta'
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/ros2_sam) by extensions ['ros']
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/ros2_sam) by extension 'ros'
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/ros2_sam/ros2_sam' with type 'ros.ament_python' and name 'ros2_sam'[0m
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/ros2_sam_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/ros2_sam_msgs) by extension 'ignore'
+[0.169s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/ros2_sam_msgs) by extension 'ignore_ament_install'
+[0.170s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/ros2_sam_msgs) by extensions ['colcon_pkg']
+[0.170s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/ros2_sam_msgs) by extension 'colcon_pkg'
+[0.170s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/ros2_sam_msgs) by extensions ['colcon_meta']
+[0.170s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/ros2_sam_msgs) by extension 'colcon_meta'
+[0.170s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/ros2_sam_msgs) by extensions ['ros']
+[0.170s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/ros2_sam/ros2_sam_msgs) by extension 'ros'
+[0.170s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/ros2_sam/ros2_sam_msgs' with type 'ros.ament_cmake' and name 'ros2_sam_msgs'[0m
+[0.170s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/segment-anything) by extensions ['ignore', 'ignore_ament_install']
+[0.170s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/segment-anything) by extension 'ignore'
+[0.170s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/segment-anything) by extension 'ignore_ament_install'
+[0.170s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/segment-anything) by extensions ['colcon_pkg']
+[0.170s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/segment-anything) by extension 'colcon_pkg'
+[0.170s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/segment-anything) by extensions ['colcon_meta']
+[0.170s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/segment-anything) by extension 'colcon_meta'
+[0.170s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/segment-anything) by extensions ['ros']
+[0.170s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/segment-anything) by extension 'ros'
+[0.170s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/segment-anything) by extensions ['cmake', 'python']
+[0.170s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/segment-anything) by extension 'cmake'
+[0.170s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/segment-anything) by extension 'python'
+[0.170s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPython package in 'src/segment-anything' passes arguments to the setup() function which requires a different identification extension than 'python'[0m
+[0.170s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/segment-anything) by extensions ['python_setup_py']
+[0.170s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/segment-anything) by extension 'python_setup_py'
+[0.312s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/segment-anything' with type 'python' and name 'segment_anything'[0m
+[0.312s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) using defaults
+[0.312s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) discover
+[0.312s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) using defaults
+[0.312s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) discover
+[0.312s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) using defaults
+[0.322s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(prefix_path) check parameters
+[0.322s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(prefix_path) discover
+[0.323s] [34mcolcon.colcon_installed_package_information.package_discovery[0m [1;30mDEBUG[0m [32mFound 8 installed packages in /Ros2_ws/install[0m
+[0.324s] [34mcolcon.colcon_installed_package_information.package_discovery[0m [1;30mDEBUG[0m [32mFound 464 installed packages in /opt/ros/humble[0m
+[0.325s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(prefix_path) using defaults
+[0.350s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'glass_segmentation' build argument 'cmake_args' from command line to 'None'
+[0.350s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'glass_segmentation' build argument 'cmake_target' from command line to 'None'
+[0.350s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'glass_segmentation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.350s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'glass_segmentation' build argument 'cmake_clean_cache' from command line to 'False'
+[0.350s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'glass_segmentation' build argument 'cmake_clean_first' from command line to 'False'
+[0.350s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'glass_segmentation' build argument 'cmake_force_configure' from command line to 'False'
+[0.350s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'glass_segmentation' build argument 'ament_cmake_args' from command line to 'None'
+[0.350s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'glass_segmentation' build argument 'catkin_cmake_args' from command line to 'None'
+[0.350s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'glass_segmentation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.350s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'glass_segmentation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/Ros2_ws/build/glass_segmentation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/Ros2_ws/install/glass_segmentation', 'merge_install': False, 'path': '/Ros2_ws/src/glass_segmentation', 'symlink_install': False, 'test_result_base': None}[0m
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_cloud_fusion' build argument 'cmake_args' from command line to 'None'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_cloud_fusion' build argument 'cmake_target' from command line to 'None'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_cloud_fusion' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_cloud_fusion' build argument 'cmake_clean_cache' from command line to 'False'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_cloud_fusion' build argument 'cmake_clean_first' from command line to 'False'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_cloud_fusion' build argument 'cmake_force_configure' from command line to 'False'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_cloud_fusion' build argument 'ament_cmake_args' from command line to 'None'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_cloud_fusion' build argument 'catkin_cmake_args' from command line to 'None'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_cloud_fusion' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'husky_cloud_fusion' with the following arguments: {'ament_cmake_args': None, 'build_base': '/Ros2_ws/build/husky_cloud_fusion', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/Ros2_ws/install/husky_cloud_fusion', 'merge_install': False, 'path': '/Ros2_ws/src/husky_cloud_fusion', 'symlink_install': False, 'test_result_base': None}[0m
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_controller' build argument 'cmake_args' from command line to 'None'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_controller' build argument 'cmake_target' from command line to 'None'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'husky_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/Ros2_ws/build/husky_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/Ros2_ws/install/husky_controller', 'merge_install': False, 'path': '/Ros2_ws/src/husky_controller', 'symlink_install': False, 'test_result_base': None}[0m
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_slam_vlp16' build argument 'cmake_args' from command line to 'None'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_slam_vlp16' build argument 'cmake_target' from command line to 'None'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_slam_vlp16' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_slam_vlp16' build argument 'cmake_clean_cache' from command line to 'False'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_slam_vlp16' build argument 'cmake_clean_first' from command line to 'False'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_slam_vlp16' build argument 'cmake_force_configure' from command line to 'False'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_slam_vlp16' build argument 'ament_cmake_args' from command line to 'None'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_slam_vlp16' build argument 'catkin_cmake_args' from command line to 'None'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'husky_slam_vlp16' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'husky_slam_vlp16' with the following arguments: {'ament_cmake_args': None, 'build_base': '/Ros2_ws/build/husky_slam_vlp16', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/Ros2_ws/install/husky_slam_vlp16', 'merge_install': False, 'path': '/Ros2_ws/src/husky_slam_vlp16', 'symlink_install': False, 'test_result_base': None}[0m
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'imu_deskew_scan' build argument 'cmake_args' from command line to 'None'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'imu_deskew_scan' build argument 'cmake_target' from command line to 'None'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'imu_deskew_scan' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'imu_deskew_scan' build argument 'cmake_clean_cache' from command line to 'False'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'imu_deskew_scan' build argument 'cmake_clean_first' from command line to 'False'
+[0.351s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'imu_deskew_scan' build argument 'cmake_force_configure' from command line to 'False'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'imu_deskew_scan' build argument 'ament_cmake_args' from command line to 'None'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'imu_deskew_scan' build argument 'catkin_cmake_args' from command line to 'None'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'imu_deskew_scan' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'imu_deskew_scan' with the following arguments: {'ament_cmake_args': None, 'build_base': '/Ros2_ws/build/imu_deskew_scan', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/Ros2_ws/install/imu_deskew_scan', 'merge_install': False, 'path': '/Ros2_ws/src/imu_deskew_scan', 'symlink_install': False, 'test_result_base': None}[0m
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2_sam_msgs' build argument 'cmake_args' from command line to 'None'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2_sam_msgs' build argument 'cmake_target' from command line to 'None'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2_sam_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2_sam_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2_sam_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2_sam_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2_sam_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2_sam_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2_sam_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'ros2_sam_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/Ros2_ws/build/ros2_sam_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/Ros2_ws/install/ros2_sam_msgs', 'merge_install': False, 'path': '/Ros2_ws/src/ros2_sam/ros2_sam_msgs', 'symlink_install': False, 'test_result_base': None}[0m
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'segment_anything' build argument 'cmake_args' from command line to 'None'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'segment_anything' build argument 'cmake_target' from command line to 'None'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'segment_anything' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'segment_anything' build argument 'cmake_clean_cache' from command line to 'False'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'segment_anything' build argument 'cmake_clean_first' from command line to 'False'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'segment_anything' build argument 'cmake_force_configure' from command line to 'False'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'segment_anything' build argument 'ament_cmake_args' from command line to 'None'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'segment_anything' build argument 'catkin_cmake_args' from command line to 'None'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'segment_anything' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'segment_anything' with the following arguments: {'ament_cmake_args': None, 'build_base': '/Ros2_ws/build/segment_anything', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/Ros2_ws/install/segment_anything', 'merge_install': False, 'path': '/Ros2_ws/src/segment-anything', 'symlink_install': False, 'test_result_base': None}[0m
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2_sam' build argument 'cmake_args' from command line to 'None'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2_sam' build argument 'cmake_target' from command line to 'None'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2_sam' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2_sam' build argument 'cmake_clean_cache' from command line to 'False'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2_sam' build argument 'cmake_clean_first' from command line to 'False'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2_sam' build argument 'cmake_force_configure' from command line to 'False'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2_sam' build argument 'ament_cmake_args' from command line to 'None'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2_sam' build argument 'catkin_cmake_args' from command line to 'None'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2_sam' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.352s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'ros2_sam' with the following arguments: {'ament_cmake_args': None, 'build_base': '/Ros2_ws/build/ros2_sam', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/Ros2_ws/install/ros2_sam', 'merge_install': False, 'path': '/Ros2_ws/src/ros2_sam/ros2_sam', 'symlink_install': False, 'test_result_base': None}[0m
+[0.352s] [34mcolcon.colcon_core.executor[0m [1;30mINFO[0m Executing jobs using 'parallel' executor
+[0.353s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete[0m
+[0.353s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/Ros2_ws/src/ros2_sam/ros2_sam_msgs' with build type 'ament_cmake'
+[0.353s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/Ros2_ws/src/ros2_sam/ros2_sam_msgs'
+[0.355s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.355s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.355s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.357s] [34mcolcon.colcon_ros.task.ament_python.build[0m [1;30mINFO[0m Building ROS package in '/Ros2_ws/src/glass_segmentation' with build type 'ament_python'
+[0.357s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('glass_segmentation', 'ament_prefix_path')
+[0.357s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/glass_segmentation/share/glass_segmentation/hook/ament_prefix_path.ps1'
+[0.358s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Ros2_ws/install/glass_segmentation/share/glass_segmentation/hook/ament_prefix_path.dsv'
+[0.358s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/glass_segmentation/share/glass_segmentation/hook/ament_prefix_path.sh'
+[0.358s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.358s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.360s] [34mcolcon.colcon_ros.task.ament_python.build[0m [1;30mINFO[0m Building ROS package in '/Ros2_ws/src/husky_cloud_fusion' with build type 'ament_python'
+[0.360s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('husky_cloud_fusion', 'ament_prefix_path')
+[0.360s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/husky_cloud_fusion/share/husky_cloud_fusion/hook/ament_prefix_path.ps1'
+[0.360s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Ros2_ws/install/husky_cloud_fusion/share/husky_cloud_fusion/hook/ament_prefix_path.dsv'
+[0.361s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/husky_cloud_fusion/share/husky_cloud_fusion/hook/ament_prefix_path.sh'
+[0.361s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.361s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.363s] [34mcolcon.colcon_ros.task.ament_python.build[0m [1;30mINFO[0m Building ROS package in '/Ros2_ws/src/husky_controller' with build type 'ament_python'
+[0.363s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('husky_controller', 'ament_prefix_path')
+[0.363s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/husky_controller/share/husky_controller/hook/ament_prefix_path.ps1'
+[0.364s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Ros2_ws/install/husky_controller/share/husky_controller/hook/ament_prefix_path.dsv'
+[0.364s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/husky_controller/share/husky_controller/hook/ament_prefix_path.sh'
+[0.364s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.364s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.366s] [34mcolcon.colcon_ros.task.ament_python.build[0m [1;30mINFO[0m Building ROS package in '/Ros2_ws/src/husky_slam_vlp16' with build type 'ament_python'
+[0.366s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('husky_slam_vlp16', 'ament_prefix_path')
+[0.366s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/husky_slam_vlp16/share/husky_slam_vlp16/hook/ament_prefix_path.ps1'
+[0.367s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Ros2_ws/install/husky_slam_vlp16/share/husky_slam_vlp16/hook/ament_prefix_path.dsv'
+[0.367s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/husky_slam_vlp16/share/husky_slam_vlp16/hook/ament_prefix_path.sh'
+[0.367s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.367s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.369s] [34mcolcon.colcon_ros.task.ament_python.build[0m [1;30mINFO[0m Building ROS package in '/Ros2_ws/src/imu_deskew_scan' with build type 'ament_python'
+[0.369s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('imu_deskew_scan', 'ament_prefix_path')
+[0.369s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/imu_deskew_scan/share/imu_deskew_scan/hook/ament_prefix_path.ps1'
+[0.370s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Ros2_ws/install/imu_deskew_scan/share/imu_deskew_scan/hook/ament_prefix_path.dsv'
+[0.370s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/imu_deskew_scan/share/imu_deskew_scan/hook/ament_prefix_path.sh'
+[0.370s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.370s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.372s] [34mcolcon.colcon_core.task.python.build[0m [1;30mINFO[0m Building Python package in '/Ros2_ws/src/segment-anything'
+[0.372s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.372s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.378s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Ros2_ws/build/ros2_sam_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/Ros2_ws/install/ros2_sam:/Ros2_ws/install/imu_deskew_scan:/Ros2_ws/install/husky_slam_vlp16:/Ros2_ws/install/husky_controller:/Ros2_ws/install/husky_cloud_fusion:/Ros2_ws/install/glass_segmentation:/opt/ros/humble /usr/bin/cmake --build /Ros2_ws/build/ros2_sam_msgs -- -j20 -l20[0m
+[0.521s] [34mcolcon.colcon_core.task.python.build[0m [1;30mINFO[0m Building Python package in '/Ros2_ws/src/glass_segmentation'
+[0.522s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.522s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.664s] [34mcolcon.colcon_core.task.python.build[0m [1;30mINFO[0m Building Python package in '/Ros2_ws/src/husky_cloud_fusion'
+[0.664s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.664s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.806s] [34mcolcon.colcon_core.task.python.build[0m [1;30mINFO[0m Building Python package in '/Ros2_ws/src/husky_controller'
+[0.807s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.807s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.945s] [34mcolcon.colcon_core.task.python.build[0m [1;30mINFO[0m Building Python package in '/Ros2_ws/src/husky_slam_vlp16'
+[0.946s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.946s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[1.087s] [34mcolcon.colcon_core.task.python.build[0m [1;30mINFO[0m Building Python package in '/Ros2_ws/src/imu_deskew_scan'
+[1.088s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.088s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[1.239s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Ros2_ws/build/ros2_sam_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/Ros2_ws/install/ros2_sam:/Ros2_ws/install/imu_deskew_scan:/Ros2_ws/install/husky_slam_vlp16:/Ros2_ws/install/husky_controller:/Ros2_ws/install/husky_cloud_fusion:/Ros2_ws/install/glass_segmentation:/opt/ros/humble /usr/bin/cmake --build /Ros2_ws/build/ros2_sam_msgs -- -j20 -l20[0m
+[1.246s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Ros2_ws/build/ros2_sam_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/Ros2_ws/install/ros2_sam:/Ros2_ws/install/imu_deskew_scan:/Ros2_ws/install/husky_slam_vlp16:/Ros2_ws/install/husky_controller:/Ros2_ws/install/husky_cloud_fusion:/Ros2_ws/install/glass_segmentation:/opt/ros/humble /usr/bin/cmake --install /Ros2_ws/build/ros2_sam_msgs[0m
+[1.292s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(ros2_sam_msgs)
+[1.293s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Ros2_ws/build/ros2_sam_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/Ros2_ws/install/ros2_sam:/Ros2_ws/install/imu_deskew_scan:/Ros2_ws/install/husky_slam_vlp16:/Ros2_ws/install/husky_controller:/Ros2_ws/install/husky_cloud_fusion:/Ros2_ws/install/glass_segmentation:/opt/ros/humble /usr/bin/cmake --install /Ros2_ws/build/ros2_sam_msgs[0m
+[1.294s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/ros2_sam_msgs' for CMake module files
+[1.295s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/ros2_sam_msgs' for CMake config files
+[1.295s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('ros2_sam_msgs', 'cmake_prefix_path')
+[1.296s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/hook/cmake_prefix_path.ps1'
+[1.296s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/hook/cmake_prefix_path.dsv'
+[1.296s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/hook/cmake_prefix_path.sh'
+[1.297s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/ros2_sam_msgs/lib'
+[1.297s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('ros2_sam_msgs', 'ld_library_path_lib')
+[1.297s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/hook/ld_library_path_lib.ps1'
+[1.298s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/hook/ld_library_path_lib.dsv'
+[1.298s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/hook/ld_library_path_lib.sh'
+[1.298s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/ros2_sam_msgs/bin'
+[1.298s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/ros2_sam_msgs/lib/pkgconfig/ros2_sam_msgs.pc'
+[1.298s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/ros2_sam_msgs/lib/python3.10/site-packages'
+[1.299s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/ros2_sam_msgs/bin'
+[1.299s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/package.ps1'
+[1.300s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/package.dsv'
+[1.300s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/package.sh'
+[1.301s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/package.bash'
+[1.301s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/package.zsh'
+[1.301s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/Ros2_ws/install/ros2_sam_msgs/share/colcon-core/packages/ros2_sam_msgs)
+[1.301s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(ros2_sam_msgs)
+[1.302s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/ros2_sam_msgs' for CMake module files
+[1.302s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/ros2_sam_msgs' for CMake config files
+[1.302s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('ros2_sam_msgs', 'cmake_prefix_path')
+[1.302s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/hook/cmake_prefix_path.ps1'
+[1.302s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/hook/cmake_prefix_path.dsv'
+[1.302s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/hook/cmake_prefix_path.sh'
+[1.303s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/ros2_sam_msgs/lib'
+[1.303s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('ros2_sam_msgs', 'ld_library_path_lib')
+[1.303s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/hook/ld_library_path_lib.ps1'
+[1.303s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/hook/ld_library_path_lib.dsv'
+[1.303s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/hook/ld_library_path_lib.sh'
+[1.303s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/ros2_sam_msgs/bin'
+[1.303s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/ros2_sam_msgs/lib/pkgconfig/ros2_sam_msgs.pc'
+[1.304s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/ros2_sam_msgs/lib/python3.10/site-packages'
+[1.304s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/ros2_sam_msgs/bin'
+[1.304s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/package.ps1'
+[1.304s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/package.dsv'
+[1.305s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/package.sh'
+[1.305s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/package.bash'
+[1.305s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/package.zsh'
+[1.305s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/Ros2_ws/install/ros2_sam_msgs/share/colcon-core/packages/ros2_sam_msgs)
+[1.305s] [34mcolcon.colcon_ros.task.ament_python.build[0m [1;30mINFO[0m Building ROS package in '/Ros2_ws/src/ros2_sam/ros2_sam' with build type 'ament_python'
+[1.306s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('ros2_sam', 'ament_prefix_path')
+[1.306s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/ros2_sam/share/ros2_sam/hook/ament_prefix_path.ps1'
+[1.306s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Ros2_ws/install/ros2_sam/share/ros2_sam/hook/ament_prefix_path.dsv'
+[1.307s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/ros2_sam/share/ros2_sam/hook/ament_prefix_path.sh'
+[1.307s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.307s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[1.468s] [34mcolcon.colcon_core.task.python.build[0m [1;30mINFO[0m Building Python package in '/Ros2_ws/src/ros2_sam/ros2_sam'
+[1.468s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.468s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[1.489s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Ros2_ws/src/segment-anything': PYTHONPATH=/Ros2_ws/build/segment_anything/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/segment_anything/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/segment_anything build --build-base /Ros2_ws/build/segment_anything/build install --record /Ros2_ws/build/segment_anything/install.log --single-version-externally-managed[0m
+[1.504s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Ros2_ws/src/imu_deskew_scan': PYTHONPATH=/Ros2_ws/build/imu_deskew_scan/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/imu_deskew_scan/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/imu_deskew_scan build --build-base /Ros2_ws/build/imu_deskew_scan/build install --record /Ros2_ws/build/imu_deskew_scan/install.log --single-version-externally-managed install_data[0m
+[1.507s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Ros2_ws/src/husky_controller': PYTHONPATH=/Ros2_ws/build/husky_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/husky_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/husky_controller build --build-base /Ros2_ws/build/husky_controller/build install --record /Ros2_ws/build/husky_controller/install.log --single-version-externally-managed install_data[0m
+[1.508s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Ros2_ws/src/glass_segmentation': PYTHONPATH=/Ros2_ws/build/glass_segmentation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/glass_segmentation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/glass_segmentation build --build-base /Ros2_ws/build/glass_segmentation/build install --record /Ros2_ws/build/glass_segmentation/install.log --single-version-externally-managed install_data[0m
+[1.587s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Ros2_ws/src/husky_slam_vlp16': PYTHONPATH=/Ros2_ws/build/husky_slam_vlp16/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/husky_slam_vlp16/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/husky_slam_vlp16 build --build-base /Ros2_ws/build/husky_slam_vlp16/build install --record /Ros2_ws/build/husky_slam_vlp16/install.log --single-version-externally-managed install_data[0m
+[1.640s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Ros2_ws/src/husky_cloud_fusion': PYTHONPATH=/Ros2_ws/build/husky_cloud_fusion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/husky_cloud_fusion/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/husky_cloud_fusion build --build-base /Ros2_ws/build/husky_cloud_fusion/build install --record /Ros2_ws/build/husky_cloud_fusion/install.log --single-version-externally-managed install_data[0m
+[1.672s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/segment_anything' for CMake module files
+[1.672s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Ros2_ws/src/segment-anything' returned '0': PYTHONPATH=/Ros2_ws/build/segment_anything/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/segment_anything/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/segment_anything build --build-base /Ros2_ws/build/segment_anything/build install --record /Ros2_ws/build/segment_anything/install.log --single-version-externally-managed[0m
+[1.673s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/segment_anything' for CMake config files
+[1.673s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/segment_anything/lib'
+[1.673s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/segment_anything/bin'
+[1.673s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/segment_anything/lib/pkgconfig/segment_anything.pc'
+[1.673s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/segment_anything/lib/python3.10/site-packages'
+[1.673s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('segment_anything', 'pythonpath')
+[1.674s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/segment_anything/share/segment_anything/hook/pythonpath.ps1'
+[1.674s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Ros2_ws/install/segment_anything/share/segment_anything/hook/pythonpath.dsv'
+[1.675s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/segment_anything/share/segment_anything/hook/pythonpath.sh'
+[1.675s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/segment_anything/bin'
+[1.675s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(segment_anything)
+[1.676s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/segment_anything/share/segment_anything/package.ps1'
+[1.676s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/Ros2_ws/install/segment_anything/share/segment_anything/package.dsv'
+[1.676s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/segment_anything/share/segment_anything/package.sh'
+[1.677s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/segment_anything/share/segment_anything/package.bash'
+[1.677s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/segment_anything/share/segment_anything/package.zsh'
+[1.677s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/Ros2_ws/install/segment_anything/share/colcon-core/packages/segment_anything)
+[1.684s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/glass_segmentation' for CMake module files
+[1.685s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Ros2_ws/src/glass_segmentation' returned '0': PYTHONPATH=/Ros2_ws/build/glass_segmentation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/glass_segmentation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/glass_segmentation build --build-base /Ros2_ws/build/glass_segmentation/build install --record /Ros2_ws/build/glass_segmentation/install.log --single-version-externally-managed install_data[0m
+[1.685s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/glass_segmentation' for CMake config files
+[1.685s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/glass_segmentation/lib'
+[1.685s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/glass_segmentation/bin'
+[1.685s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/glass_segmentation/lib/pkgconfig/glass_segmentation.pc'
+[1.686s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/glass_segmentation/lib/python3.10/site-packages'
+[1.686s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('glass_segmentation', 'pythonpath')
+[1.686s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/glass_segmentation/share/glass_segmentation/hook/pythonpath.ps1'
+[1.687s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Ros2_ws/install/glass_segmentation/share/glass_segmentation/hook/pythonpath.dsv'
+[1.687s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/glass_segmentation/share/glass_segmentation/hook/pythonpath.sh'
+[1.688s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/glass_segmentation/bin'
+[1.688s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(glass_segmentation)
+[1.688s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/glass_segmentation/share/glass_segmentation/package.ps1'
+[1.689s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/Ros2_ws/install/glass_segmentation/share/glass_segmentation/package.dsv'
+[1.689s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/glass_segmentation/share/glass_segmentation/package.sh'
+[1.689s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/glass_segmentation/share/glass_segmentation/package.bash'
+[1.690s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/glass_segmentation/share/glass_segmentation/package.zsh'
+[1.690s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/Ros2_ws/install/glass_segmentation/share/colcon-core/packages/glass_segmentation)
+[1.691s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/imu_deskew_scan' for CMake module files
+[1.691s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/imu_deskew_scan' for CMake config files
+[1.692s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Ros2_ws/src/imu_deskew_scan' returned '0': PYTHONPATH=/Ros2_ws/build/imu_deskew_scan/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/imu_deskew_scan/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/imu_deskew_scan build --build-base /Ros2_ws/build/imu_deskew_scan/build install --record /Ros2_ws/build/imu_deskew_scan/install.log --single-version-externally-managed install_data[0m
+[1.692s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/imu_deskew_scan/lib'
+[1.692s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/imu_deskew_scan/bin'
+[1.692s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/imu_deskew_scan/lib/pkgconfig/imu_deskew_scan.pc'
+[1.693s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/imu_deskew_scan/lib/python3.10/site-packages'
+[1.693s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('imu_deskew_scan', 'pythonpath')
+[1.693s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/imu_deskew_scan/share/imu_deskew_scan/hook/pythonpath.ps1'
+[1.693s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Ros2_ws/install/imu_deskew_scan/share/imu_deskew_scan/hook/pythonpath.dsv'
+[1.693s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/imu_deskew_scan/share/imu_deskew_scan/hook/pythonpath.sh'
+[1.693s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/imu_deskew_scan/bin'
+[1.693s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(imu_deskew_scan)
+[1.694s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/imu_deskew_scan/share/imu_deskew_scan/package.ps1'
+[1.694s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/Ros2_ws/install/imu_deskew_scan/share/imu_deskew_scan/package.dsv'
+[1.694s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/imu_deskew_scan/share/imu_deskew_scan/package.sh'
+[1.694s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/imu_deskew_scan/share/imu_deskew_scan/package.bash'
+[1.694s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/imu_deskew_scan/share/imu_deskew_scan/package.zsh'
+[1.695s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/Ros2_ws/install/imu_deskew_scan/share/colcon-core/packages/imu_deskew_scan)
+[1.740s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Ros2_ws/src/ros2_sam/ros2_sam': PYTHONPATH=/Ros2_ws/build/ros2_sam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/ros2_sam/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ros2_sam build --build-base /Ros2_ws/build/ros2_sam/build install --record /Ros2_ws/build/ros2_sam/install.log --single-version-externally-managed install_data[0m
+[1.767s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/husky_controller' for CMake module files
+[1.767s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Ros2_ws/src/husky_controller' returned '0': PYTHONPATH=/Ros2_ws/build/husky_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/husky_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/husky_controller build --build-base /Ros2_ws/build/husky_controller/build install --record /Ros2_ws/build/husky_controller/install.log --single-version-externally-managed install_data[0m
+[1.767s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/husky_controller' for CMake config files
+[1.768s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/husky_controller/lib'
+[1.768s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/husky_controller/bin'
+[1.768s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/husky_controller/lib/pkgconfig/husky_controller.pc'
+[1.768s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/husky_controller/lib/python3.10/site-packages'
+[1.768s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('husky_controller', 'pythonpath')
+[1.768s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/husky_controller/share/husky_controller/hook/pythonpath.ps1'
+[1.769s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Ros2_ws/install/husky_controller/share/husky_controller/hook/pythonpath.dsv'
+[1.769s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/husky_controller/share/husky_controller/hook/pythonpath.sh'
+[1.770s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/husky_controller/bin'
+[1.770s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(husky_controller)
+[1.770s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/husky_controller/share/husky_controller/package.ps1'
+[1.771s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/Ros2_ws/install/husky_controller/share/husky_controller/package.dsv'
+[1.771s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/husky_controller/share/husky_controller/package.sh'
+[1.771s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/husky_controller/share/husky_controller/package.bash'
+[1.772s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/husky_controller/share/husky_controller/package.zsh'
+[1.772s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/Ros2_ws/install/husky_controller/share/colcon-core/packages/husky_controller)
+[1.778s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/husky_slam_vlp16' for CMake module files
+[1.778s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Ros2_ws/src/husky_slam_vlp16' returned '0': PYTHONPATH=/Ros2_ws/build/husky_slam_vlp16/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/husky_slam_vlp16/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/husky_slam_vlp16 build --build-base /Ros2_ws/build/husky_slam_vlp16/build install --record /Ros2_ws/build/husky_slam_vlp16/install.log --single-version-externally-managed install_data[0m
+[1.779s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/husky_slam_vlp16' for CMake config files
+[1.779s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/husky_slam_vlp16/lib'
+[1.779s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/husky_slam_vlp16/bin'
+[1.779s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/husky_slam_vlp16/lib/pkgconfig/husky_slam_vlp16.pc'
+[1.780s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/husky_slam_vlp16/lib/python3.10/site-packages'
+[1.780s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('husky_slam_vlp16', 'pythonpath')
+[1.780s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/husky_slam_vlp16/share/husky_slam_vlp16/hook/pythonpath.ps1'
+[1.780s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Ros2_ws/install/husky_slam_vlp16/share/husky_slam_vlp16/hook/pythonpath.dsv'
+[1.780s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/husky_slam_vlp16/share/husky_slam_vlp16/hook/pythonpath.sh'
+[1.781s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/husky_slam_vlp16/bin'
+[1.781s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(husky_slam_vlp16)
+[1.781s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/husky_slam_vlp16/share/husky_slam_vlp16/package.ps1'
+[1.782s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/Ros2_ws/install/husky_slam_vlp16/share/husky_slam_vlp16/package.dsv'
+[1.782s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/husky_slam_vlp16/share/husky_slam_vlp16/package.sh'
+[1.783s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/husky_slam_vlp16/share/husky_slam_vlp16/package.bash'
+[1.783s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/husky_slam_vlp16/share/husky_slam_vlp16/package.zsh'
+[1.783s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/Ros2_ws/install/husky_slam_vlp16/share/colcon-core/packages/husky_slam_vlp16)
+[1.828s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/husky_cloud_fusion' for CMake module files
+[1.828s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Ros2_ws/src/husky_cloud_fusion' returned '0': PYTHONPATH=/Ros2_ws/build/husky_cloud_fusion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/husky_cloud_fusion/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/husky_cloud_fusion build --build-base /Ros2_ws/build/husky_cloud_fusion/build install --record /Ros2_ws/build/husky_cloud_fusion/install.log --single-version-externally-managed install_data[0m
+[1.828s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/husky_cloud_fusion' for CMake config files
+[1.829s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/husky_cloud_fusion/lib'
+[1.829s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/husky_cloud_fusion/bin'
+[1.829s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/husky_cloud_fusion/lib/pkgconfig/husky_cloud_fusion.pc'
+[1.829s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/husky_cloud_fusion/lib/python3.10/site-packages'
+[1.829s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('husky_cloud_fusion', 'pythonpath')
+[1.830s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/husky_cloud_fusion/share/husky_cloud_fusion/hook/pythonpath.ps1'
+[1.830s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Ros2_ws/install/husky_cloud_fusion/share/husky_cloud_fusion/hook/pythonpath.dsv'
+[1.830s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/husky_cloud_fusion/share/husky_cloud_fusion/hook/pythonpath.sh'
+[1.831s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/husky_cloud_fusion/bin'
+[1.831s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(husky_cloud_fusion)
+[1.831s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/husky_cloud_fusion/share/husky_cloud_fusion/package.ps1'
+[1.832s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/Ros2_ws/install/husky_cloud_fusion/share/husky_cloud_fusion/package.dsv'
+[1.832s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/husky_cloud_fusion/share/husky_cloud_fusion/package.sh'
+[1.832s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/husky_cloud_fusion/share/husky_cloud_fusion/package.bash'
+[1.833s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/husky_cloud_fusion/share/husky_cloud_fusion/package.zsh'
+[1.833s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/Ros2_ws/install/husky_cloud_fusion/share/colcon-core/packages/husky_cloud_fusion)
+[1.912s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/ros2_sam' for CMake module files
+[1.912s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Ros2_ws/src/ros2_sam/ros2_sam' returned '0': PYTHONPATH=/Ros2_ws/build/ros2_sam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/ros2_sam/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ros2_sam build --build-base /Ros2_ws/build/ros2_sam/build install --record /Ros2_ws/build/ros2_sam/install.log --single-version-externally-managed install_data[0m
+[1.913s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/ros2_sam' for CMake config files
+[1.913s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/ros2_sam/lib'
+[1.913s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/ros2_sam/bin'
+[1.913s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/ros2_sam/lib/pkgconfig/ros2_sam.pc'
+[1.914s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/ros2_sam/lib/python3.10/site-packages'
+[1.914s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('ros2_sam', 'pythonpath')
+[1.914s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/ros2_sam/share/ros2_sam/hook/pythonpath.ps1'
+[1.914s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Ros2_ws/install/ros2_sam/share/ros2_sam/hook/pythonpath.dsv'
+[1.915s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Ros2_ws/install/ros2_sam/share/ros2_sam/hook/pythonpath.sh'
+[1.915s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Ros2_ws/install/ros2_sam/bin'
+[1.915s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(ros2_sam)
+[1.915s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/ros2_sam/share/ros2_sam/package.ps1'
+[1.916s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/Ros2_ws/install/ros2_sam/share/ros2_sam/package.dsv'
+[1.916s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/ros2_sam/share/ros2_sam/package.sh'
+[1.917s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/ros2_sam/share/ros2_sam/package.bash'
+[1.917s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Ros2_ws/install/ros2_sam/share/ros2_sam/package.zsh'
+[1.917s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/Ros2_ws/install/ros2_sam/share/colcon-core/packages/ros2_sam)
+[1.918s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mclosing loop[0m
+[1.918s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mloop closed[0m
+[1.918s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete finished with '0'[0m
+[1.918s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoining thread[0m
+[1.922s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.922s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.922s] [34mcolcon.colcon_notification.desktop_notification[0m [1;30mINFO[0m Sending desktop notification using 'notify2'
+[1.929s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoined thread[0m
+[1.929s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/Ros2_ws/install/local_setup.ps1'
+[1.930s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/Ros2_ws/install/_local_setup_util_ps1.py'
+[1.930s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/Ros2_ws/install/setup.ps1'
+[1.931s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/Ros2_ws/install/local_setup.sh'
+[1.931s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/Ros2_ws/install/_local_setup_util_sh.py'
+[1.932s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/Ros2_ws/install/setup.sh'
+[1.932s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/Ros2_ws/install/local_setup.bash'
+[1.932s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/Ros2_ws/install/setup.bash'
+[1.933s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/Ros2_ws/install/local_setup.zsh'
+[1.933s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/Ros2_ws/install/setup.zsh'

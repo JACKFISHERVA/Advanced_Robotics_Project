@@ -1,0 +1,12 @@
+Metadata-Version: 2.1
+Name: ros2-sam
+Version: 1.0.0
+Summary: ROS 2 wrapper for Meta's Segment-Anything model.
+Home-page: UNKNOWN
+Maintainer: Adrian Röfer, mhubii
+Maintainer-email: aroefer@cs.uni-freiburg.de, martin.huber@kcl.ac.uk
+License: GNU
+Platform: UNKNOWN
+
+UNKNOWN
+

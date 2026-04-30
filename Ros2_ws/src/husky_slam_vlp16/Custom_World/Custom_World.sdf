@@ -1,0 +1,152 @@
+<?xml version='1.0' encoding='ASCII'?>
+<sdf version='1.7'>
+  <world name='Custom_World'>
+    <physics type="ode">
+      <max_step_size>0.003</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+    <plugin name='ignition::gazebo::systems::Physics' filename='libignition-gazebo-physics-system.so'/>
+    <plugin name='ignition::gazebo::systems::UserCommands' filename='libignition-gazebo-user-commands-system.so'/>
+    <plugin name='ignition::gazebo::systems::SceneBroadcaster' filename='libignition-gazebo-scene-broadcaster-system.so'/>
+    <plugin name="ignition::gazebo::systems::Sensors" filename="libignition-gazebo-sensors-system.so">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <plugin name="ignition::gazebo::systems::Imu" filename="libignition-gazebo-imu-system.so"/>
+    <plugin name="ignition::gazebo::systems::NavSat" filename="libignition-gazebo-navsat-system.so"/>
+
+    <scene>
+      <ambient>1 1 1 1</ambient>
+      <background>0.3 0.7 0.9 1</background>
+      <shadows>1</shadows>
+      <grid>false</grid>
+    </scene>
+
+    <light type="directional" name="sun">
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>1 1 1 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <direction>-0.3 0.2 -1</direction>
+      <cast_shadows>true</cast_shadows>
+    </light>
+
+    <spherical_coordinates>
+      <surface_model>EARTH_WGS84</surface_model>
+      <world_frame_orientation>ENU</world_frame_orientation>
+      <latitude_deg>-22.986687</latitude_deg>
+      <longitude_deg>-43.202501</longitude_deg>
+      <elevation>0</elevation>
+      <heading_deg>0</heading_deg>
+    </spherical_coordinates>
+
+    <!-- TODO(rkreinin): Fix lighting so that spawning multiple robots does not crash the sim-->
+    <!-- <light type="directional" name="sun">
+      <cast_shadows>0</cast_shadows>
+      <pose>-5 -3 10 0 0 0</pose>
+      <diffuse>1 1 1 1</diffuse>
+      <specular>1 1 1 1</specular>
+      <direction>0 0 -1</direction>
+    </light> -->
+
+<model name="room">
+  <static>true</static>
+  <link name="floor_link">
+    <collision name="floor_collision">
+      <geometry>
+        <box>
+          <size>24 28 0.1</size>
+        </box>
+      </geometry>
+    </collision>
+  <visual name="floor_visual">
+    <geometry>
+    <box>
+      <size>24 28 0.1</size>
+    </box>
+    </geometry>
+    <pose>0 0 0.0 0 0 0</pose>
+    <material>
+      <!-- fallback so it NEVER goes black -->
+      <ambient>0.6 0.6 0.6 1</ambient>
+      <diffuse>0.7 0.7 0.7 1</diffuse>
+      <pbr>
+        <metal>
+          <!-- TEMP FIX: use absolute path -->
+          <albedo_map>file:///home/fish/Documents/Project_Files/Custom_World/materials/textures/concrete/Concrete_Albedo.png</albedo_map>
+
+          <!-- REQUIRED to prevent OGRE2 black fallback -->
+          <roughness>0.9</roughness>
+        </metal>
+      </pbr>
+    </material>
+  </visual>
+  </link>
+</model>
+  <!-- ===== WALL MATERIAL (light) ===== -->
+
+  <!-- North wall -->
+  <link name="north_wall">
+    <collision name="c">
+      <geometry><box><size>24 0.2 3</size></box></geometry>
+    </collision>
+    <visual name="v">
+      <geometry><box><size>24 0.2 3</size></box></geometry>
+      <pose>0 14 1.5 0 0 0</pose>
+      <material>
+        <ambient>0.9 0.9 0.9 1</ambient>
+        <diffuse>0.95 0.95 0.95 1</diffuse>
+      </material>
+    </visual>
+  </link>
+
+  <!-- South wall -->
+  <link name="south_wall">
+    <collision name="c">
+      <geometry><box><size>24 0.2 3</size></box></geometry>
+    </collision>
+    <visual name="v">
+      <geometry><box><size>24 0.2 3</size></box></geometry>
+      <pose>0 -14 1.5 0 0 0</pose>
+      <material>
+        <ambient>0.9 0.9 0.9 1</ambient>
+        <diffuse>0.95 0.95 0.95 1</diffuse>
+      </material>
+    </visual>
+  </link>
+
+  <!-- East wall -->
+  <link name="east_wall">
+    <collision name="c">
+      <geometry><box><size>0.2 28 3</size></box></geometry>
+    </collision>
+    <visual name="v">
+      <geometry><box><size>0.2 28 3</size></box></geometry>
+      <pose>12 0 1.5 0 0 0</pose>
+      <material>
+        <ambient>0.9 0.9 0.9 1</ambient>
+        <diffuse>0.95 0.95 0.95 1</diffuse>
+      </material>
+    </visual>
+  </link>
+
+  <!-- West wall -->
+  <link name="west_wall">
+    <collision name="c">
+      <geometry><box><size>0.2 28 3</size></box></geometry>
+    </collision>
+    <visual name="v">
+      <geometry><box><size>0.2 28 3</size></box></geometry>
+      <pose>-12 0 1.5 0 0 0</pose>
+      <material>
+        <ambient>0.9 0.9 0.9 1</ambient>
+        <diffuse>0.95 0.95 0.95 1</diffuse>
+      </material>
+    </visual>
+  </link>
+
+<include>
+  <uri>model://models/Ramp</uri>
+  <pose>3 0.5 0 0 0 1.57</pose>
+</include>
+
+  </world>
+</sdf>

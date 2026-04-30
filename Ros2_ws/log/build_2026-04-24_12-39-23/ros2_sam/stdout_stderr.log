@@ -1,0 +1,61 @@
+running egg_info
+creating ../../../build/ros2_sam/ros2_sam.egg-info
+writing ../../../build/ros2_sam/ros2_sam.egg-info/PKG-INFO
+writing dependency_links to ../../../build/ros2_sam/ros2_sam.egg-info/dependency_links.txt
+writing entry points to ../../../build/ros2_sam/ros2_sam.egg-info/entry_points.txt
+writing requirements to ../../../build/ros2_sam/ros2_sam.egg-info/requires.txt
+writing top-level names to ../../../build/ros2_sam/ros2_sam.egg-info/top_level.txt
+writing manifest file '../../../build/ros2_sam/ros2_sam.egg-info/SOURCES.txt'
+reading manifest file '../../../build/ros2_sam/ros2_sam.egg-info/SOURCES.txt'
+writing manifest file '../../../build/ros2_sam/ros2_sam.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /Ros2_ws/build/ros2_sam/build
+creating /Ros2_ws/build/ros2_sam/build/lib
+creating /Ros2_ws/build/ros2_sam/build/lib/scripts
+copying scripts/__init__.py -> /Ros2_ws/build/ros2_sam/build/lib/scripts
+copying scripts/sam_server_node.py -> /Ros2_ws/build/ros2_sam/build/lib/scripts
+copying scripts/sam_client_node.py -> /Ros2_ws/build/ros2_sam/build/lib/scripts
+creating /Ros2_ws/build/ros2_sam/build/lib/ros2_sam
+copying ros2_sam/sam.py -> /Ros2_ws/build/ros2_sam/build/lib/ros2_sam
+copying ros2_sam/sam_client.py -> /Ros2_ws/build/ros2_sam/build/lib/ros2_sam
+copying ros2_sam/__init__.py -> /Ros2_ws/build/ros2_sam/build/lib/ros2_sam
+copying ros2_sam/utils.py -> /Ros2_ws/build/ros2_sam/build/lib/ros2_sam
+copying ros2_sam/sam_server.py -> /Ros2_ws/build/ros2_sam/build/lib/ros2_sam
+running install
+running install_lib
+creating /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/scripts
+copying /Ros2_ws/build/ros2_sam/build/lib/scripts/__init__.py -> /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/scripts
+copying /Ros2_ws/build/ros2_sam/build/lib/scripts/sam_server_node.py -> /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/scripts
+copying /Ros2_ws/build/ros2_sam/build/lib/scripts/sam_client_node.py -> /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/scripts
+creating /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam
+copying /Ros2_ws/build/ros2_sam/build/lib/ros2_sam/sam.py -> /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam
+copying /Ros2_ws/build/ros2_sam/build/lib/ros2_sam/sam_client.py -> /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam
+copying /Ros2_ws/build/ros2_sam/build/lib/ros2_sam/__init__.py -> /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam
+copying /Ros2_ws/build/ros2_sam/build/lib/ros2_sam/utils.py -> /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam
+copying /Ros2_ws/build/ros2_sam/build/lib/ros2_sam/sam_server.py -> /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam
+byte-compiling /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/scripts/__init__.py to __init__.cpython-310.pyc
+byte-compiling /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/scripts/sam_server_node.py to sam_server_node.cpython-310.pyc
+byte-compiling /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/scripts/sam_client_node.py to sam_client_node.cpython-310.pyc
+byte-compiling /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam/sam.py to sam.cpython-310.pyc
+byte-compiling /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam/sam_client.py to sam_client.cpython-310.pyc
+byte-compiling /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam/__init__.py to __init__.cpython-310.pyc
+byte-compiling /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam/utils.py to utils.cpython-310.pyc
+byte-compiling /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam/sam_server.py to sam_server.cpython-310.pyc
+running install_data
+creating /Ros2_ws/install/ros2_sam/share/ament_index
+creating /Ros2_ws/install/ros2_sam/share/ament_index/resource_index
+creating /Ros2_ws/install/ros2_sam/share/ament_index/resource_index/packages
+copying resource/ros2_sam -> /Ros2_ws/install/ros2_sam/share/ament_index/resource_index/packages
+copying package.xml -> /Ros2_ws/install/ros2_sam/share/ros2_sam
+creating /Ros2_ws/install/ros2_sam/share/ros2_sam/launch
+copying launch/server.launch.py -> /Ros2_ws/install/ros2_sam/share/ros2_sam/launch
+creating /Ros2_ws/install/ros2_sam/share/ros2_sam/data
+copying data/lab.png -> /Ros2_ws/install/ros2_sam/share/ros2_sam/data
+copying data/car.jpg -> /Ros2_ws/install/ros2_sam/share/ros2_sam/data
+running install_egg_info
+Copying ../../../build/ros2_sam/ros2_sam.egg-info to /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam-1.0.0-py3.10.egg-info
+running install_scripts
+Installing sam_client_node script to /Ros2_ws/install/ros2_sam/lib/ros2_sam
+Installing sam_server_node script to /Ros2_ws/install/ros2_sam/lib/ros2_sam
+writing list of installed files to '/Ros2_ws/build/ros2_sam/install.log'

@@ -1,0 +1,9 @@
+[console_scripts]
+imu_corrector = husky_slam_vlp16.imu_frame_corrector:main
+imu_heading_controller = husky_slam_vlp16.imu_heading_controller:main
+imu_level_scan = husky_slam_vlp16.imu_level_pointcloud_to_laserscan:main
+imu_plane_vlp16_scan = husky_slam_vlp16.imu_plane_vlp16_scan:main
+robust_imu_plane_vlp16_scan = husky_slam_vlp16.robust_imu_plane_vlp16_scan:main
+terrain_mapper = husky_slam_vlp16.terrain_mapper:main
+terrain_state_viz_node = husky_slam_vlp16.terrain_state_viz_node:main
+

@@ -1,0 +1,22 @@
+[0.491s] Invoking command in '/Ros2_ws/src/ros2_sam/ros2_sam': PYTHONPATH=/Ros2_ws/build/ros2_sam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/ros2_sam/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ros2_sam build --build-base /Ros2_ws/build/ros2_sam/build install --record /Ros2_ws/build/ros2_sam/install.log --single-version-externally-managed install_data
+[0.624s] running egg_info
+[0.624s] writing ../../../build/ros2_sam/ros2_sam.egg-info/PKG-INFO
+[0.624s] writing dependency_links to ../../../build/ros2_sam/ros2_sam.egg-info/dependency_links.txt
+[0.624s] writing entry points to ../../../build/ros2_sam/ros2_sam.egg-info/entry_points.txt
+[0.625s] writing requirements to ../../../build/ros2_sam/ros2_sam.egg-info/requires.txt
+[0.625s] writing top-level names to ../../../build/ros2_sam/ros2_sam.egg-info/top_level.txt
+[0.626s] reading manifest file '../../../build/ros2_sam/ros2_sam.egg-info/SOURCES.txt'
+[0.626s] writing manifest file '../../../build/ros2_sam/ros2_sam.egg-info/SOURCES.txt'
+[0.626s] running build
+[0.626s] running build_py
+[0.626s] running install
+[0.626s] running install_lib
+[0.627s] running install_data
+[0.627s] running install_egg_info
+[0.628s] removing '/Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam-1.0.0-py3.10.egg-info' (and everything under it)
+[0.628s] Copying ../../../build/ros2_sam/ros2_sam.egg-info to /Ros2_ws/install/ros2_sam/lib/python3.10/site-packages/ros2_sam-1.0.0-py3.10.egg-info
+[0.629s] running install_scripts
+[0.640s] Installing sam_client_node script to /Ros2_ws/install/ros2_sam/lib/ros2_sam
+[0.640s] Installing sam_server_node script to /Ros2_ws/install/ros2_sam/lib/ros2_sam
+[0.640s] writing list of installed files to '/Ros2_ws/build/ros2_sam/install.log'
+[0.654s] Invoked command in '/Ros2_ws/src/ros2_sam/ros2_sam' returned '0': PYTHONPATH=/Ros2_ws/build/ros2_sam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/ros2_sam/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ros2_sam build --build-base /Ros2_ws/build/ros2_sam/build install --record /Ros2_ws/build/ros2_sam/install.log --single-version-externally-managed install_data

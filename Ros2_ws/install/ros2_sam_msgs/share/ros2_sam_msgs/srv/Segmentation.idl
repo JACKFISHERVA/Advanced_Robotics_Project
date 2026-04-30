@@ -1,0 +1,50 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from ros2_sam_msgs/srv/Segmentation.srv
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Point.idl"
+#include "sensor_msgs/msg/Image.idl"
+#include "std_msgs/msg/Int32MultiArray.idl"
+
+module ros2_sam_msgs {
+  module srv {
+    struct Segmentation_Request {
+      @verbatim (language="comment", text=
+        "Image to segment")
+      sensor_msgs::msg::Image image;
+
+      @verbatim (language="comment", text=
+        "Points to start segmentation from")
+      sequence<geometry_msgs::msg::Point> query_points;
+
+      @verbatim (language="comment", text=
+        "Mark points as positive or negative samples")
+      sequence<int32> query_labels;
+
+      @verbatim (language="comment", text=
+        "Boxes can only be positive samples")
+      std_msgs::msg::Int32MultiArray boxes;
+
+      @verbatim (language="comment", text=
+        "Generate multiple masks")
+      boolean multimask;
+
+      @verbatim (language="comment", text=
+        "Send back logits")
+      boolean logits;
+    };
+    struct Segmentation_Response {
+      @verbatim (language="comment", text=
+        "Masks generated for the query")
+      sequence<sensor_msgs::msg::Image> masks;
+
+      @verbatim (language="comment", text=
+        "Scores for the masks")
+      sequence<float> scores;
+
+      @verbatim (language="comment", text=
+        "Logit activations of the masks")
+      sequence<sensor_msgs::msg::Image> logits;
+    };
+  };
+};

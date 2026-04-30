@@ -1,0 +1,23 @@
+[1.403s] Invoking command in '/Ros2_ws/src/husky_controller': PYTHONPATH=/Ros2_ws/build/husky_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/husky_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/husky_controller build --build-base /Ros2_ws/build/husky_controller/build install --record /Ros2_ws/build/husky_controller/install.log --single-version-externally-managed install_data
+[1.578s] running egg_info
+[1.578s] writing ../../build/husky_controller/husky_controller.egg-info/PKG-INFO
+[1.579s] writing dependency_links to ../../build/husky_controller/husky_controller.egg-info/dependency_links.txt
+[1.579s] writing entry points to ../../build/husky_controller/husky_controller.egg-info/entry_points.txt
+[1.579s] writing requirements to ../../build/husky_controller/husky_controller.egg-info/requires.txt
+[1.579s] writing top-level names to ../../build/husky_controller/husky_controller.egg-info/top_level.txt
+[1.580s] reading manifest file '../../build/husky_controller/husky_controller.egg-info/SOURCES.txt'
+[1.580s] writing manifest file '../../build/husky_controller/husky_controller.egg-info/SOURCES.txt'
+[1.580s] running build
+[1.581s] running build_py
+[1.581s] running install
+[1.581s] running install_lib
+[1.582s] running install_data
+[1.582s] running install_egg_info
+[1.583s] removing '/Ros2_ws/install/husky_controller/lib/python3.10/site-packages/husky_controller-0.0.0-py3.10.egg-info' (and everything under it)
+[1.583s] Copying ../../build/husky_controller/husky_controller.egg-info to /Ros2_ws/install/husky_controller/lib/python3.10/site-packages/husky_controller-0.0.0-py3.10.egg-info
+[1.584s] running install_scripts
+[1.597s] Installing circle_drive script to /Ros2_ws/install/husky_controller/lib/husky_controller
+[1.597s] Installing scan_odom script to /Ros2_ws/install/husky_controller/lib/husky_controller
+[1.597s] Installing wanderer script to /Ros2_ws/install/husky_controller/lib/husky_controller
+[1.597s] writing list of installed files to '/Ros2_ws/build/husky_controller/install.log'
+[1.612s] Invoked command in '/Ros2_ws/src/husky_controller' returned '0': PYTHONPATH=/Ros2_ws/build/husky_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/husky_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/husky_controller build --build-base /Ros2_ws/build/husky_controller/build install --record /Ros2_ws/build/husky_controller/install.log --single-version-externally-managed install_data

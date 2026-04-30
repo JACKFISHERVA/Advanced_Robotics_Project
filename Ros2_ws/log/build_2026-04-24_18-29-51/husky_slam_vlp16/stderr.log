@@ -1,0 +1,5 @@
+  File "/Ros2_ws/install/husky_slam_vlp16/lib/python3.10/site-packages/husky_slam_vlp16/imu_frame_corrector.py", line 28
+    self.rot = R.from_euler('z', 5, degrees=True) * self.rot = R.from_euler('y', 90, degrees=True) * R.from_euler('z', -34, degrees=True)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: cannot assign to expression
+

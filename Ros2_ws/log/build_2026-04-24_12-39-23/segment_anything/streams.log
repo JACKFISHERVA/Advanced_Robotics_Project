@@ -1,0 +1,73 @@
+[1.089s] Invoking command in '/Ros2_ws/src/segment-anything': PYTHONPATH=/Ros2_ws/build/segment_anything/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/segment_anything/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/segment_anything build --build-base /Ros2_ws/build/segment_anything/build install --record /Ros2_ws/build/segment_anything/install.log --single-version-externally-managed
+[1.228s] running egg_info
+[1.228s] creating ../../build/segment_anything/segment_anything.egg-info
+[1.228s] writing ../../build/segment_anything/segment_anything.egg-info/PKG-INFO
+[1.228s] writing dependency_links to ../../build/segment_anything/segment_anything.egg-info/dependency_links.txt
+[1.228s] writing requirements to ../../build/segment_anything/segment_anything.egg-info/requires.txt
+[1.229s] writing top-level names to ../../build/segment_anything/segment_anything.egg-info/top_level.txt
+[1.229s] writing manifest file '../../build/segment_anything/segment_anything.egg-info/SOURCES.txt'
+[1.230s] reading manifest file '../../build/segment_anything/segment_anything.egg-info/SOURCES.txt'
+[1.230s] adding license file 'LICENSE'
+[1.230s] writing manifest file '../../build/segment_anything/segment_anything.egg-info/SOURCES.txt'
+[1.230s] running build
+[1.230s] running build_py
+[1.230s] creating /Ros2_ws/build/segment_anything/build
+[1.230s] creating /Ros2_ws/build/segment_anything/build/lib
+[1.230s] creating /Ros2_ws/build/segment_anything/build/lib/segment_anything
+[1.230s] copying segment_anything/predictor.py -> /Ros2_ws/build/segment_anything/build/lib/segment_anything
+[1.231s] copying segment_anything/build_sam.py -> /Ros2_ws/build/segment_anything/build/lib/segment_anything
+[1.231s] copying segment_anything/__init__.py -> /Ros2_ws/build/segment_anything/build/lib/segment_anything
+[1.231s] copying segment_anything/automatic_mask_generator.py -> /Ros2_ws/build/segment_anything/build/lib/segment_anything
+[1.231s] creating /Ros2_ws/build/segment_anything/build/lib/segment_anything/modeling
+[1.232s] copying segment_anything/modeling/common.py -> /Ros2_ws/build/segment_anything/build/lib/segment_anything/modeling
+[1.232s] copying segment_anything/modeling/transformer.py -> /Ros2_ws/build/segment_anything/build/lib/segment_anything/modeling
+[1.232s] copying segment_anything/modeling/mask_decoder.py -> /Ros2_ws/build/segment_anything/build/lib/segment_anything/modeling
+[1.232s] copying segment_anything/modeling/prompt_encoder.py -> /Ros2_ws/build/segment_anything/build/lib/segment_anything/modeling
+[1.232s] copying segment_anything/modeling/sam.py -> /Ros2_ws/build/segment_anything/build/lib/segment_anything/modeling
+[1.233s] copying segment_anything/modeling/__init__.py -> /Ros2_ws/build/segment_anything/build/lib/segment_anything/modeling
+[1.233s] copying segment_anything/modeling/image_encoder.py -> /Ros2_ws/build/segment_anything/build/lib/segment_anything/modeling
+[1.233s] creating /Ros2_ws/build/segment_anything/build/lib/segment_anything/utils
+[1.233s] copying segment_anything/utils/__init__.py -> /Ros2_ws/build/segment_anything/build/lib/segment_anything/utils
+[1.233s] copying segment_anything/utils/transforms.py -> /Ros2_ws/build/segment_anything/build/lib/segment_anything/utils
+[1.234s] copying segment_anything/utils/onnx.py -> /Ros2_ws/build/segment_anything/build/lib/segment_anything/utils
+[1.234s] copying segment_anything/utils/amg.py -> /Ros2_ws/build/segment_anything/build/lib/segment_anything/utils
+[1.234s] running install
+[1.235s] running install_lib
+[1.236s] creating /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything
+[1.236s] copying /Ros2_ws/build/segment_anything/build/lib/segment_anything/predictor.py -> /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything
+[1.236s] creating /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/modeling
+[1.236s] copying /Ros2_ws/build/segment_anything/build/lib/segment_anything/modeling/common.py -> /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/modeling
+[1.236s] copying /Ros2_ws/build/segment_anything/build/lib/segment_anything/modeling/transformer.py -> /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/modeling
+[1.236s] copying /Ros2_ws/build/segment_anything/build/lib/segment_anything/modeling/mask_decoder.py -> /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/modeling
+[1.236s] copying /Ros2_ws/build/segment_anything/build/lib/segment_anything/modeling/prompt_encoder.py -> /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/modeling
+[1.236s] copying /Ros2_ws/build/segment_anything/build/lib/segment_anything/modeling/sam.py -> /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/modeling
+[1.236s] copying /Ros2_ws/build/segment_anything/build/lib/segment_anything/modeling/__init__.py -> /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/modeling
+[1.236s] copying /Ros2_ws/build/segment_anything/build/lib/segment_anything/modeling/image_encoder.py -> /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/modeling
+[1.236s] copying /Ros2_ws/build/segment_anything/build/lib/segment_anything/build_sam.py -> /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything
+[1.236s] copying /Ros2_ws/build/segment_anything/build/lib/segment_anything/__init__.py -> /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything
+[1.237s] creating /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/utils
+[1.237s] copying /Ros2_ws/build/segment_anything/build/lib/segment_anything/utils/__init__.py -> /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/utils
+[1.237s] copying /Ros2_ws/build/segment_anything/build/lib/segment_anything/utils/transforms.py -> /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/utils
+[1.237s] copying /Ros2_ws/build/segment_anything/build/lib/segment_anything/utils/onnx.py -> /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/utils
+[1.237s] copying /Ros2_ws/build/segment_anything/build/lib/segment_anything/utils/amg.py -> /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/utils
+[1.237s] copying /Ros2_ws/build/segment_anything/build/lib/segment_anything/automatic_mask_generator.py -> /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything
+[1.237s] byte-compiling /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/predictor.py to predictor.cpython-310.pyc
+[1.239s] byte-compiling /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/modeling/common.py to common.cpython-310.pyc
+[1.239s] byte-compiling /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/modeling/transformer.py to transformer.cpython-310.pyc
+[1.240s] byte-compiling /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/modeling/mask_decoder.py to mask_decoder.cpython-310.pyc
+[1.240s] byte-compiling /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/modeling/prompt_encoder.py to prompt_encoder.cpython-310.pyc
+[1.241s] byte-compiling /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/modeling/sam.py to sam.cpython-310.pyc
+[1.242s] byte-compiling /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/modeling/__init__.py to __init__.cpython-310.pyc
+[1.242s] byte-compiling /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/modeling/image_encoder.py to image_encoder.cpython-310.pyc
+[1.243s] byte-compiling /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/build_sam.py to build_sam.cpython-310.pyc
+[1.243s] byte-compiling /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/__init__.py to __init__.cpython-310.pyc
+[1.243s] byte-compiling /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/utils/__init__.py to __init__.cpython-310.pyc
+[1.243s] byte-compiling /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/utils/transforms.py to transforms.cpython-310.pyc
+[1.244s] byte-compiling /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/utils/onnx.py to onnx.cpython-310.pyc
+[1.244s] byte-compiling /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/utils/amg.py to amg.cpython-310.pyc
+[1.246s] byte-compiling /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything/automatic_mask_generator.py to automatic_mask_generator.cpython-310.pyc
+[1.247s] running install_egg_info
+[1.248s] Copying ../../build/segment_anything/segment_anything.egg-info to /Ros2_ws/install/segment_anything/lib/python3.10/site-packages/segment_anything-1.0-py3.10.egg-info
+[1.248s] running install_scripts
+[1.262s] writing list of installed files to '/Ros2_ws/build/segment_anything/install.log'
+[1.277s] Invoked command in '/Ros2_ws/src/segment-anything' returned '0': PYTHONPATH=/Ros2_ws/build/segment_anything/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/segment_anything/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/segment_anything build --build-base /Ros2_ws/build/segment_anything/build install --record /Ros2_ws/build/segment_anything/install.log --single-version-externally-managed

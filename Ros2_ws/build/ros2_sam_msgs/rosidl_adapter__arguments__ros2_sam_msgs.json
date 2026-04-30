@@ -1,0 +1,6 @@
+{
+  "package_name": "ros2_sam_msgs",
+  "non_idl_tuples": [
+    "/Ros2_ws/src/ros2_sam/ros2_sam_msgs:srv/Segmentation.srv"
+  ]
+}

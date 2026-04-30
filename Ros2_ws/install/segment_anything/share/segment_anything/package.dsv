@@ -1,0 +1,3 @@
+source;share/segment_anything/hook/pythonpath.ps1
+source;share/segment_anything/hook/pythonpath.dsv
+source;share/segment_anything/hook/pythonpath.sh

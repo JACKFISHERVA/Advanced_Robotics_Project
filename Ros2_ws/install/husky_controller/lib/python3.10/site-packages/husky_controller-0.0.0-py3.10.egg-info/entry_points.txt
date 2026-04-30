@@ -1,0 +1,5 @@
+[console_scripts]
+circle_drive = husky_controller.circle_drive:main
+scan_odom = husky_controller.scan_odom:main
+wanderer = husky_controller.wanderer:main
+

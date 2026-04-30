@@ -1,0 +1,28 @@
+[1.156s] Invoking command in '/Ros2_ws/src/husky_slam_vlp16': PYTHONPATH=/Ros2_ws/build/husky_slam_vlp16/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/husky_slam_vlp16/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/husky_slam_vlp16 build --build-base /Ros2_ws/build/husky_slam_vlp16/build install --record /Ros2_ws/build/husky_slam_vlp16/install.log --single-version-externally-managed install_data
+[1.294s] running egg_info
+[1.294s] writing ../../build/husky_slam_vlp16/husky_slam_vlp16.egg-info/PKG-INFO
+[1.294s] writing dependency_links to ../../build/husky_slam_vlp16/husky_slam_vlp16.egg-info/dependency_links.txt
+[1.294s] writing entry points to ../../build/husky_slam_vlp16/husky_slam_vlp16.egg-info/entry_points.txt
+[1.295s] writing requirements to ../../build/husky_slam_vlp16/husky_slam_vlp16.egg-info/requires.txt
+[1.295s] writing top-level names to ../../build/husky_slam_vlp16/husky_slam_vlp16.egg-info/top_level.txt
+[1.296s] reading manifest file '../../build/husky_slam_vlp16/husky_slam_vlp16.egg-info/SOURCES.txt'
+[1.296s] writing manifest file '../../build/husky_slam_vlp16/husky_slam_vlp16.egg-info/SOURCES.txt'
+[1.296s] running build
+[1.296s] running build_py
+[1.296s] copying husky_slam_vlp16/imu_frame_corrector.py -> /Ros2_ws/build/husky_slam_vlp16/build/lib/husky_slam_vlp16
+[1.296s] running install
+[1.297s] running install_lib
+[1.297s] copying /Ros2_ws/build/husky_slam_vlp16/build/lib/husky_slam_vlp16/imu_frame_corrector.py -> /Ros2_ws/install/husky_slam_vlp16/lib/python3.10/site-packages/husky_slam_vlp16
+[1.297s] byte-compiling /Ros2_ws/install/husky_slam_vlp16/lib/python3.10/site-packages/husky_slam_vlp16/imu_frame_corrector.py to imu_frame_corrector.cpython-310.pyc
+[1.298s] running install_data
+[1.298s] running install_egg_info
+[1.299s] removing '/Ros2_ws/install/husky_slam_vlp16/lib/python3.10/site-packages/husky_slam_vlp16-0.0.1-py3.10.egg-info' (and everything under it)
+[1.299s] Copying ../../build/husky_slam_vlp16/husky_slam_vlp16.egg-info to /Ros2_ws/install/husky_slam_vlp16/lib/python3.10/site-packages/husky_slam_vlp16-0.0.1-py3.10.egg-info
+[1.299s] running install_scripts
+[1.312s] Installing imu_corrector script to /Ros2_ws/install/husky_slam_vlp16/lib/husky_slam_vlp16
+[1.313s] Installing imu_heading_controller script to /Ros2_ws/install/husky_slam_vlp16/lib/husky_slam_vlp16
+[1.313s] Installing imu_level_scan script to /Ros2_ws/install/husky_slam_vlp16/lib/husky_slam_vlp16
+[1.313s] Installing terrain_mapper script to /Ros2_ws/install/husky_slam_vlp16/lib/husky_slam_vlp16
+[1.313s] Installing terrain_state_viz_node script to /Ros2_ws/install/husky_slam_vlp16/lib/husky_slam_vlp16
+[1.313s] writing list of installed files to '/Ros2_ws/build/husky_slam_vlp16/install.log'
+[1.332s] Invoked command in '/Ros2_ws/src/husky_slam_vlp16' returned '0': PYTHONPATH=/Ros2_ws/build/husky_slam_vlp16/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/husky_slam_vlp16/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/husky_slam_vlp16 build --build-base /Ros2_ws/build/husky_slam_vlp16/build install --record /Ros2_ws/build/husky_slam_vlp16/install.log --single-version-externally-managed install_data

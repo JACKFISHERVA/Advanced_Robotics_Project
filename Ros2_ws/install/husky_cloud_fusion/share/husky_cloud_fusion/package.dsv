@@ -1,0 +1,6 @@
+source;share/husky_cloud_fusion/hook/pythonpath.ps1
+source;share/husky_cloud_fusion/hook/pythonpath.dsv
+source;share/husky_cloud_fusion/hook/pythonpath.sh
+source;share/husky_cloud_fusion/hook/ament_prefix_path.ps1
+source;share/husky_cloud_fusion/hook/ament_prefix_path.dsv
+source;share/husky_cloud_fusion/hook/ament_prefix_path.sh

@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/imu_deskew_scan/imu_deskew_scan.egg-info
+writing ../../build/imu_deskew_scan/imu_deskew_scan.egg-info/PKG-INFO
+writing dependency_links to ../../build/imu_deskew_scan/imu_deskew_scan.egg-info/dependency_links.txt
+writing entry points to ../../build/imu_deskew_scan/imu_deskew_scan.egg-info/entry_points.txt
+writing requirements to ../../build/imu_deskew_scan/imu_deskew_scan.egg-info/requires.txt
+writing top-level names to ../../build/imu_deskew_scan/imu_deskew_scan.egg-info/top_level.txt
+writing manifest file '../../build/imu_deskew_scan/imu_deskew_scan.egg-info/SOURCES.txt'
+reading manifest file '../../build/imu_deskew_scan/imu_deskew_scan.egg-info/SOURCES.txt'
+writing manifest file '../../build/imu_deskew_scan/imu_deskew_scan.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /Ros2_ws/build/imu_deskew_scan/build
+creating /Ros2_ws/build/imu_deskew_scan/build/lib
+creating /Ros2_ws/build/imu_deskew_scan/build/lib/imu_deskew_scan
+copying imu_deskew_scan/imu_deskew_scan.py -> /Ros2_ws/build/imu_deskew_scan/build/lib/imu_deskew_scan
+copying imu_deskew_scan/__init__.py -> /Ros2_ws/build/imu_deskew_scan/build/lib/imu_deskew_scan
+running install
+running install_lib
+creating /Ros2_ws/install/imu_deskew_scan/lib/python3.10/site-packages/imu_deskew_scan
+copying /Ros2_ws/build/imu_deskew_scan/build/lib/imu_deskew_scan/imu_deskew_scan.py -> /Ros2_ws/install/imu_deskew_scan/lib/python3.10/site-packages/imu_deskew_scan
+copying /Ros2_ws/build/imu_deskew_scan/build/lib/imu_deskew_scan/__init__.py -> /Ros2_ws/install/imu_deskew_scan/lib/python3.10/site-packages/imu_deskew_scan
+byte-compiling /Ros2_ws/install/imu_deskew_scan/lib/python3.10/site-packages/imu_deskew_scan/imu_deskew_scan.py to imu_deskew_scan.cpython-310.pyc
+byte-compiling /Ros2_ws/install/imu_deskew_scan/lib/python3.10/site-packages/imu_deskew_scan/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /Ros2_ws/install/imu_deskew_scan/share/ament_index
+creating /Ros2_ws/install/imu_deskew_scan/share/ament_index/resource_index
+creating /Ros2_ws/install/imu_deskew_scan/share/ament_index/resource_index/packages
+copying resource/imu_deskew_scan -> /Ros2_ws/install/imu_deskew_scan/share/ament_index/resource_index/packages
+copying package.xml -> /Ros2_ws/install/imu_deskew_scan/share/imu_deskew_scan
+running install_egg_info
+Copying ../../build/imu_deskew_scan/imu_deskew_scan.egg-info to /Ros2_ws/install/imu_deskew_scan/lib/python3.10/site-packages/imu_deskew_scan-0.0.0-py3.10.egg-info
+running install_scripts
+Installing imu_deskew_scan script to /Ros2_ws/install/imu_deskew_scan/lib/imu_deskew_scan
+writing list of installed files to '/Ros2_ws/build/imu_deskew_scan/install.log'

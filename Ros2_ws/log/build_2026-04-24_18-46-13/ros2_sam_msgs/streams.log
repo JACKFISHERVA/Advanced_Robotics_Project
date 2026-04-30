@@ -1,0 +1,161 @@
+[0.022s] Invoking command in '/Ros2_ws/build/ros2_sam_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/Ros2_ws/install/ros2_sam:/Ros2_ws/install/imu_deskew_scan:/Ros2_ws/install/husky_slam_vlp16:/Ros2_ws/install/husky_controller:/Ros2_ws/install/husky_cloud_fusion:/Ros2_ws/install/glass_segmentation:/opt/ros/humble /usr/bin/cmake --build /Ros2_ws/build/ros2_sam_msgs -- -j20 -l20
+[0.735s] [  3%] Built target ros2_sam_msgs__rs
+[0.735s] [  6%] Built target ros2_sam_msgs__cpp
+[0.735s] [ 15%] Built target ros2_sam_msgs__rosidl_generator_c
+[0.735s] [ 15%] Built target ament_cmake_python_copy_ros2_sam_msgs
+[0.735s] [ 25%] Built target ros2_sam_msgs__rosidl_typesupport_fastrtps_cpp
+[0.735s] [ 34%] Built target ros2_sam_msgs__rosidl_typesupport_cpp
+[0.735s] [ 43%] Built target ros2_sam_msgs__rosidl_typesupport_introspection_cpp
+[0.735s] [ 53%] Built target ros2_sam_msgs__rosidl_typesupport_c
+[0.735s] [ 62%] Built target ros2_sam_msgs__rosidl_typesupport_fastrtps_c
+[0.735s] [ 71%] Built target ros2_sam_msgs__rosidl_typesupport_introspection_c
+[0.735s] [ 71%] Built target ros2_sam_msgs
+[0.735s] [ 75%] Built target ros2_sam_msgs__py
+[0.735s] [ 81%] Built target ros2_sam_msgs__rosidl_generator_py
+[0.735s] [ 93%] Built target ros2_sam_msgs__rosidl_typesupport_introspection_c__pyext
+[0.735s] [ 93%] Built target ros2_sam_msgs__rosidl_typesupport_c__pyext
+[0.735s] [100%] Built target ros2_sam_msgs__rosidl_typesupport_fastrtps_c__pyext
+[0.735s] running egg_info
+[0.735s] writing ros2_sam_msgs.egg-info/PKG-INFO
+[0.735s] writing dependency_links to ros2_sam_msgs.egg-info/dependency_links.txt
+[0.735s] writing top-level names to ros2_sam_msgs.egg-info/top_level.txt
+[0.735s] reading manifest file 'ros2_sam_msgs.egg-info/SOURCES.txt'
+[0.735s] writing manifest file 'ros2_sam_msgs.egg-info/SOURCES.txt'
+[0.735s] [100%] Built target ament_cmake_python_build_ros2_sam_msgs_egg
+[0.878s] Invoked command in '/Ros2_ws/build/ros2_sam_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/Ros2_ws/install/ros2_sam:/Ros2_ws/install/imu_deskew_scan:/Ros2_ws/install/husky_slam_vlp16:/Ros2_ws/install/husky_controller:/Ros2_ws/install/husky_cloud_fusion:/Ros2_ws/install/glass_segmentation:/opt/ros/humble /usr/bin/cmake --build /Ros2_ws/build/ros2_sam_msgs -- -j20 -l20
+[0.884s] Invoking command in '/Ros2_ws/build/ros2_sam_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/Ros2_ws/install/ros2_sam:/Ros2_ws/install/imu_deskew_scan:/Ros2_ws/install/husky_slam_vlp16:/Ros2_ws/install/husky_controller:/Ros2_ws/install/husky_cloud_fusion:/Ros2_ws/install/glass_segmentation:/opt/ros/humble /usr/bin/cmake --install /Ros2_ws/build/ros2_sam_msgs
+[0.891s] -- Install configuration: "Release"
+[0.891s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ament_index/resource_index/rosidl_interfaces/ros2_sam_msgs
+[0.891s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs
+[0.891s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/msg
+[0.891s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/msg/rosidl_generator_c__visibility_control.h
+[0.891s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv
+[0.891s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv/segmentation.h
+[0.891s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv/detail
+[0.891s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv/detail/segmentation__type_support.h
+[0.891s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv/detail/segmentation__functions.c
+[0.891s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv/detail/segmentation__functions.h
+[0.892s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv/detail/segmentation__struct.h
+[0.892s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/environment/library_path.sh
+[0.892s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/environment/library_path.dsv
+[0.892s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/lib/libros2_sam_msgs__rosidl_generator_c.so
+[0.892s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs
+[0.892s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/msg
+[0.892s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[0.892s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv
+[0.892s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv/detail
+[0.892s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv/detail/segmentation__rosidl_typesupport_fastrtps_c.h
+[0.892s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/lib/libros2_sam_msgs__rosidl_typesupport_fastrtps_c.so
+[0.892s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs
+[0.892s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/msg
+[0.892s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[0.892s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv
+[0.893s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv/segmentation.hpp
+[0.893s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv/detail
+[0.893s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv/detail/segmentation__type_support.hpp
+[0.893s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv/detail/segmentation__struct.hpp
+[0.893s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv/detail/segmentation__traits.hpp
+[0.893s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv/detail/segmentation__builder.hpp
+[0.893s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs
+[0.893s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/msg
+[0.893s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[0.893s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv
+[0.893s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv/detail
+[0.893s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv/detail/dds_fastrtps
+[0.893s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv/detail/segmentation__rosidl_typesupport_fastrtps_cpp.hpp
+[0.893s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/lib/libros2_sam_msgs__rosidl_typesupport_fastrtps_cpp.so
+[0.893s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs
+[0.894s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/msg
+[0.894s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[0.894s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv
+[0.894s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv/detail
+[0.894s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv/detail/segmentation__type_support.c
+[0.894s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv/detail/segmentation__rosidl_typesupport_introspection_c.h
+[0.894s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/lib/libros2_sam_msgs__rosidl_typesupport_introspection_c.so
+[0.894s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/lib/libros2_sam_msgs__rosidl_typesupport_c.so
+[0.894s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs
+[0.894s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv
+[0.894s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv/detail
+[0.894s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv/detail/segmentation__rosidl_typesupport_introspection_cpp.hpp
+[0.894s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/include/ros2_sam_msgs/ros2_sam_msgs/srv/detail/segmentation__type_support.cpp
+[0.894s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/lib/libros2_sam_msgs__rosidl_typesupport_introspection_cpp.so
+[0.894s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/lib/libros2_sam_msgs__rosidl_typesupport_cpp.so
+[0.894s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/environment/pythonpath.sh
+[0.894s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/environment/pythonpath.dsv
+[0.895s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/local/lib/python3.10/dist-packages/ros2_sam_msgs-1.0.0-py3.10.egg-info
+[0.895s] -- Installing: /Ros2_ws/install/ros2_sam_msgs/local/lib/python3.10/dist-packages/ros2_sam_msgs-1.0.0-py3.10.egg-info/dependency_links.txt
+[0.895s] -- Installing: /Ros2_ws/install/ros2_sam_msgs/local/lib/python3.10/dist-packages/ros2_sam_msgs-1.0.0-py3.10.egg-info/PKG-INFO
+[0.895s] -- Installing: /Ros2_ws/install/ros2_sam_msgs/local/lib/python3.10/dist-packages/ros2_sam_msgs-1.0.0-py3.10.egg-info/SOURCES.txt
+[0.895s] -- Installing: /Ros2_ws/install/ros2_sam_msgs/local/lib/python3.10/dist-packages/ros2_sam_msgs-1.0.0-py3.10.egg-info/top_level.txt
+[0.895s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/local/lib/python3.10/dist-packages/ros2_sam_msgs
+[0.895s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/local/lib/python3.10/dist-packages/ros2_sam_msgs/_ros2_sam_msgs_s.ep.rosidl_typesupport_c.c
+[0.895s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/local/lib/python3.10/dist-packages/ros2_sam_msgs/ros2_sam_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.895s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/local/lib/python3.10/dist-packages/ros2_sam_msgs/ros2_sam_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.895s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/local/lib/python3.10/dist-packages/ros2_sam_msgs/ros2_sam_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.895s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/local/lib/python3.10/dist-packages/ros2_sam_msgs/libros2_sam_msgs__rosidl_generator_py.so
+[0.895s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/local/lib/python3.10/dist-packages/ros2_sam_msgs/_ros2_sam_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[0.895s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/local/lib/python3.10/dist-packages/ros2_sam_msgs/__init__.py
+[0.895s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/local/lib/python3.10/dist-packages/ros2_sam_msgs/_ros2_sam_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[0.895s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/local/lib/python3.10/dist-packages/ros2_sam_msgs/srv
+[0.895s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/local/lib/python3.10/dist-packages/ros2_sam_msgs/srv/_segmentation.py
+[0.895s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/local/lib/python3.10/dist-packages/ros2_sam_msgs/srv/_segmentation_s.c
+[0.896s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/local/lib/python3.10/dist-packages/ros2_sam_msgs/srv/__init__.py
+[0.916s] Listing '/Ros2_ws/install/ros2_sam_msgs/local/lib/python3.10/dist-packages/ros2_sam_msgs'...
+[0.916s] Listing '/Ros2_ws/install/ros2_sam_msgs/local/lib/python3.10/dist-packages/ros2_sam_msgs/srv'...
+[0.919s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/local/lib/python3.10/dist-packages/ros2_sam_msgs/ros2_sam_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[0.919s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/local/lib/python3.10/dist-packages/ros2_sam_msgs/ros2_sam_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[0.919s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/local/lib/python3.10/dist-packages/ros2_sam_msgs/ros2_sam_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[0.920s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/lib/libros2_sam_msgs__rosidl_generator_py.so
+[0.920s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ament_index/resource_index/rust_packages/ros2_sam_msgs
+[0.920s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/rust
+[0.920s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/rust/src
+[0.920s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/rust/src/srv.rs
+[0.920s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/rust/src/lib.rs
+[0.920s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/rust/src/srv
+[0.920s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/rust/src/srv/rmw.rs
+[0.920s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/rust/build.rs
+[0.920s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/rust/Cargo.toml
+[0.920s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/srv/Segmentation.idl
+[0.920s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/srv/Segmentation.srv
+[0.921s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/srv/Segmentation_Request.msg
+[0.921s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/srv/Segmentation_Response.msg
+[0.921s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ament_index/resource_index/package_run_dependencies/ros2_sam_msgs
+[0.921s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ament_index/resource_index/parent_prefix_path/ros2_sam_msgs
+[0.921s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/environment/ament_prefix_path.sh
+[0.921s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/environment/ament_prefix_path.dsv
+[0.921s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/environment/path.sh
+[0.921s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/environment/path.dsv
+[0.921s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/local_setup.bash
+[0.921s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/local_setup.sh
+[0.921s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/local_setup.zsh
+[0.921s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/local_setup.dsv
+[0.921s] -- Installing: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/package.dsv
+[0.921s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ament_index/resource_index/packages/ros2_sam_msgs
+[0.921s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/export_ros2_sam_msgs__rosidl_generator_cExport.cmake
+[0.922s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/export_ros2_sam_msgs__rosidl_generator_cExport-release.cmake
+[0.922s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/export_ros2_sam_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[0.922s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/export_ros2_sam_msgs__rosidl_typesupport_fastrtps_cExport-release.cmake
+[0.922s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/export_ros2_sam_msgs__rosidl_generator_cppExport.cmake
+[0.922s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/export_ros2_sam_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[0.922s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/export_ros2_sam_msgs__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[0.922s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/ros2_sam_msgs__rosidl_typesupport_introspection_cExport.cmake
+[0.922s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/ros2_sam_msgs__rosidl_typesupport_introspection_cExport-release.cmake
+[0.922s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/ros2_sam_msgs__rosidl_typesupport_cExport.cmake
+[0.922s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/ros2_sam_msgs__rosidl_typesupport_cExport-release.cmake
+[0.922s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/ros2_sam_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[0.922s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/ros2_sam_msgs__rosidl_typesupport_introspection_cppExport-release.cmake
+[0.922s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/ros2_sam_msgs__rosidl_typesupport_cppExport.cmake
+[0.922s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/ros2_sam_msgs__rosidl_typesupport_cppExport-release.cmake
+[0.922s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/export_ros2_sam_msgs__rosidl_generator_pyExport.cmake
+[0.923s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/export_ros2_sam_msgs__rosidl_generator_pyExport-release.cmake
+[0.923s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/rosidl_cmake-extras.cmake
+[0.923s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.923s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.923s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[0.923s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[0.923s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[0.923s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[0.923s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/ros2_sam_msgsConfig.cmake
+[0.923s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/cmake/ros2_sam_msgsConfig-version.cmake
+[0.923s] -- Up-to-date: /Ros2_ws/install/ros2_sam_msgs/share/ros2_sam_msgs/package.xml
+[0.924s] Invoked command in '/Ros2_ws/build/ros2_sam_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/Ros2_ws/install/ros2_sam:/Ros2_ws/install/imu_deskew_scan:/Ros2_ws/install/husky_slam_vlp16:/Ros2_ws/install/husky_controller:/Ros2_ws/install/husky_cloud_fusion:/Ros2_ws/install/glass_segmentation:/opt/ros/humble /usr/bin/cmake --install /Ros2_ws/build/ros2_sam_msgs

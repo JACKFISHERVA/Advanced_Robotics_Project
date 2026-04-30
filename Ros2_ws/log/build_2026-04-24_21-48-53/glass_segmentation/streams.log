@@ -1,0 +1,21 @@
+[1.229s] Invoking command in '/Ros2_ws/src/glass_segmentation': PYTHONPATH=/Ros2_ws/build/glass_segmentation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/glass_segmentation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/glass_segmentation build --build-base /Ros2_ws/build/glass_segmentation/build install --record /Ros2_ws/build/glass_segmentation/install.log --single-version-externally-managed install_data
+[1.366s] running egg_info
+[1.366s] writing ../../build/glass_segmentation/glass_segmentation.egg-info/PKG-INFO
+[1.367s] writing dependency_links to ../../build/glass_segmentation/glass_segmentation.egg-info/dependency_links.txt
+[1.367s] writing entry points to ../../build/glass_segmentation/glass_segmentation.egg-info/entry_points.txt
+[1.367s] writing requirements to ../../build/glass_segmentation/glass_segmentation.egg-info/requires.txt
+[1.367s] writing top-level names to ../../build/glass_segmentation/glass_segmentation.egg-info/top_level.txt
+[1.368s] reading manifest file '../../build/glass_segmentation/glass_segmentation.egg-info/SOURCES.txt'
+[1.369s] writing manifest file '../../build/glass_segmentation/glass_segmentation.egg-info/SOURCES.txt'
+[1.369s] running build
+[1.369s] running build_py
+[1.369s] running install
+[1.369s] running install_lib
+[1.370s] running install_data
+[1.370s] running install_egg_info
+[1.371s] removing '/Ros2_ws/install/glass_segmentation/lib/python3.10/site-packages/glass_segmentation-0.0.0-py3.10.egg-info' (and everything under it)
+[1.371s] Copying ../../build/glass_segmentation/glass_segmentation.egg-info to /Ros2_ws/install/glass_segmentation/lib/python3.10/site-packages/glass_segmentation-0.0.0-py3.10.egg-info
+[1.372s] running install_scripts
+[1.385s] Installing glass_segmenter script to /Ros2_ws/install/glass_segmentation/lib/glass_segmentation
+[1.385s] writing list of installed files to '/Ros2_ws/build/glass_segmentation/install.log'
+[1.409s] Invoked command in '/Ros2_ws/src/glass_segmentation' returned '0': PYTHONPATH=/Ros2_ws/build/glass_segmentation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/Ros2_ws/install/glass_segmentation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/glass_segmentation build --build-base /Ros2_ws/build/glass_segmentation/build install --record /Ros2_ws/build/glass_segmentation/install.log --single-version-externally-managed install_data

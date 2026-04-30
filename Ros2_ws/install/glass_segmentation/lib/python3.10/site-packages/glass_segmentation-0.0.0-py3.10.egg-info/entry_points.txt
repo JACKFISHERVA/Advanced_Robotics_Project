@@ -1,0 +1,3 @@
+[console_scripts]
+glass_segmenter = glass_segmentation.glass_segmenter:main
+

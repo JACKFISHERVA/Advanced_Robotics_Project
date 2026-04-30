@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "ros2_sam_msgs__rs",
+		"source" : "/Ros2_ws/build/ros2_sam_msgs/ros2_sam_msgs__rs"
+	}
+}

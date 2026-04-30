@@ -1,0 +1,31 @@
+running egg_info
+writing ../../build/husky_slam_vlp16/husky_slam_vlp16.egg-info/PKG-INFO
+writing dependency_links to ../../build/husky_slam_vlp16/husky_slam_vlp16.egg-info/dependency_links.txt
+writing entry points to ../../build/husky_slam_vlp16/husky_slam_vlp16.egg-info/entry_points.txt
+writing requirements to ../../build/husky_slam_vlp16/husky_slam_vlp16.egg-info/requires.txt
+writing top-level names to ../../build/husky_slam_vlp16/husky_slam_vlp16.egg-info/top_level.txt
+reading manifest file '../../build/husky_slam_vlp16/husky_slam_vlp16.egg-info/SOURCES.txt'
+writing manifest file '../../build/husky_slam_vlp16/husky_slam_vlp16.egg-info/SOURCES.txt'
+running build
+running build_py
+copying husky_slam_vlp16/imu_frame_corrector.py -> /Ros2_ws/build/husky_slam_vlp16/build/lib/husky_slam_vlp16
+running install
+running install_lib
+copying /Ros2_ws/build/husky_slam_vlp16/build/lib/husky_slam_vlp16/imu_frame_corrector.py -> /Ros2_ws/install/husky_slam_vlp16/lib/python3.10/site-packages/husky_slam_vlp16
+byte-compiling /Ros2_ws/install/husky_slam_vlp16/lib/python3.10/site-packages/husky_slam_vlp16/imu_frame_corrector.py to imu_frame_corrector.cpython-310.pyc
+  File "/Ros2_ws/install/husky_slam_vlp16/lib/python3.10/site-packages/husky_slam_vlp16/imu_frame_corrector.py", line 28
+    self.rot = R.from_euler('z', 5, degrees=True) * self.rot = R.from_euler('y', 90, degrees=True) * R.from_euler('z', -34, degrees=True)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: cannot assign to expression
+
+running install_data
+running install_egg_info
+removing '/Ros2_ws/install/husky_slam_vlp16/lib/python3.10/site-packages/husky_slam_vlp16-0.0.1-py3.10.egg-info' (and everything under it)
+Copying ../../build/husky_slam_vlp16/husky_slam_vlp16.egg-info to /Ros2_ws/install/husky_slam_vlp16/lib/python3.10/site-packages/husky_slam_vlp16-0.0.1-py3.10.egg-info
+running install_scripts
+Installing imu_corrector script to /Ros2_ws/install/husky_slam_vlp16/lib/husky_slam_vlp16
+Installing imu_heading_controller script to /Ros2_ws/install/husky_slam_vlp16/lib/husky_slam_vlp16
+Installing imu_level_scan script to /Ros2_ws/install/husky_slam_vlp16/lib/husky_slam_vlp16
+Installing terrain_mapper script to /Ros2_ws/install/husky_slam_vlp16/lib/husky_slam_vlp16
+Installing terrain_state_viz_node script to /Ros2_ws/install/husky_slam_vlp16/lib/husky_slam_vlp16
+writing list of installed files to '/Ros2_ws/build/husky_slam_vlp16/install.log'
